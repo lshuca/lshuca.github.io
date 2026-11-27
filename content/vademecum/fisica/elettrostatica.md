@@ -4,7 +4,7 @@ disciplina = 'fisica'
 anno = 5
 classi = [5]
 weight = 10
-ripasso = ['/pages/pyphysics/electromagnetism/efield_intro', '/pages/pyphysics/electromagnetism/efield_punti', '/pages/pyphysics/electromagnetism/efield_filo', '/strumenti/campo-elettrico']
+ripasso = ['/pages/pyphysics/electromagnetism/efield_intro', '/pages/pyphysics/electromagnetism/efield_punti', '/pages/pyphysics/electromagnetism/efield_filo', '/pages/pyphysics/electromagnetism/efield_piano', '/pages/pyphysics/electromagnetism/efield_sfera', '/strumenti/campo-elettrico']
 draft = true
 +++
 

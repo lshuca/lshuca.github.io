@@ -54,3 +54,7 @@ dove $p = q \cdot 2d$ è il **momento di dipolo**. Il campo decresce più rapida
 [Introduzione al campo elettrico]({{< ref "/pages/pyphysics/electromagnetism/efield_intro" >}} "Introduzione al campo elettrico")
 
 [Campo elettrico di un filo infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_filo" >}} "Campo elettrico di un filo infinito")
+
+[Campo elettrico di un piano infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_piano" >}} "Campo elettrico di un piano infinito")
+
+[Campo elettrico di una sfera carica]({{< ref "/pages/pyphysics/electromagnetism/efield_sfera" >}} "Campo elettrico di una sfera carica")

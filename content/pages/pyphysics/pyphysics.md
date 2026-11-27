@@ -49,6 +49,10 @@ Approfondimenti:
 
 [Campo elettrico di un filo carico infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_filo" >}}  "Campo elettrico di un filo carico infinito")
 
+[Campo elettrico di un piano carico infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_piano" >}}  "Campo elettrico di un piano carico infinito")
+
+[Campo elettrico di una sfera carica, conduttrice e isolante]({{< ref "/pages/pyphysics/electromagnetism/efield_sfera" >}}  "Campo elettrico di una sfera carica")
+
 [Introduzione al campo magnetico]({{< ref "/pages/pyphysics/electromagnetism/bfield_intro" >}}  "Introduzione al campo magnetico")
 
 Per provare: [simulatore di campo elettrico]({{< ref "/strumenti/campo-elettrico" >}}  "Simulatore di campo elettrico"), [carica in un campo magnetico]({{< ref "/strumenti/carica-campo-magnetico" >}}  "Carica in un campo magnetico") e [resistori in serie e in parallelo]({{< ref "/strumenti/circuiti" >}}  "Resistori in serie e in parallelo").

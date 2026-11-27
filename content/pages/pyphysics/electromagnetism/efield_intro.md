@@ -57,3 +57,7 @@ $$E = 8{,}99 \times 10^9 \cdot \dfrac{2 \times 10^{-6}}{(0{,}5)^2} = 8{,}99 \tim
 [Campo elettrico di cariche puntiformi]({{< ref "/pages/pyphysics/electromagnetism/efield_punti" >}} "Campo elettrico di cariche puntiformi")
 
 [Campo elettrico di un filo infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_filo" >}} "Campo elettrico di un filo infinito")
+
+[Campo elettrico di un piano infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_piano" >}} "Campo elettrico di un piano infinito")
+
+[Campo elettrico di una sfera carica]({{< ref "/pages/pyphysics/electromagnetism/efield_sfera" >}} "Campo elettrico di una sfera carica")
