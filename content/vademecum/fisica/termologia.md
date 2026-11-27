@@ -31,3 +31,32 @@ ripasso = ['/vademecum/fisica/grandezze-misure', '/vademecum/fisica/lavoro-energ
     * Come si calcola il calore necessario per portare del ghiaccio a $-10\ ^\circ\text{C}$ fino ad acqua a $20\ ^\circ\text{C}$?
 1. Come si legge il grafico temperatura-calore fornito durante il riscaldamento di una sostanza?
 1. Perché il sudore ci rinfresca? Che differenza c'è tra evaporazione ed ebollizione?
+
+{{< formulario >}}
+**Temperatura e dilatazione**
+
+| Relazione | Formula |
+|---|---|
+| Da Celsius a kelvin (le differenze sono uguali) | $T = t + 273{,}15 \qquad \Delta T\,[\text{K}] = \Delta t\,[^\circ\text{C}]$ |
+| Dilatazione lineare | $\Delta\ell = \alpha\,\ell_0\,\Delta T \quad [\alpha] = \text{K}^{-1}$ |
+| Dilatazione volumica | $\Delta V = \beta\,V_0\,\Delta T \qquad \beta \approx 3\,\alpha$ |
+
+**Calore e calorimetria**
+
+| Relazione | Formula |
+|---|---|
+| Caloria (esperimento di Joule) | $1\ \text{cal} = 4{,}186\ \text{J}$ |
+| Calore scambiato ($c$ calore specifico) | $Q = c\,m\,\Delta T \quad [c] = \text{J}/(\text{kg} \cdot \text{K}) \qquad c_{\text{acqua}} = 4186\ \text{J}/(\text{kg} \cdot \text{K})$ |
+| Capacità termica | $C = c\,m \quad [\text{J/K}]$ |
+| Temperatura di equilibrio di due corpi | $T_e = \dfrac{c_1 m_1 T_1 + c_2 m_2 T_2}{c_1 m_1 + c_2 m_2}$ |
+| Calorimetro con equivalente in acqua $m_e$ (si somma alla massa d'acqua) | $c_x m_x (T_x - T_e) = c_{\text{acqua}}\,(m_{\text{acqua}} + m_e)(T_e - T_{\text{acqua}})$ |
+| Conduzione attraverso una parete (spessore $d$, area $S$, conducibilità $\lambda$) | $\dfrac{Q}{\Delta t} = \lambda\,\dfrac{S\,\Delta T}{d}$ |
+
+**Cambiamenti di stato**
+
+| Relazione | Formula |
+|---|---|
+| Calore latente (a temperatura costante) | $Q = L\,m \quad [L] = \text{J/kg}$ |
+| Calori latenti dell'acqua | $L_{\text{fusione}} = 3{,}33 \cdot 10^5\ \text{J/kg} \qquad L_{\text{vaporizzazione}} = 2{,}26 \cdot 10^6\ \text{J/kg}$ |
+| Ghiaccio da $-10\ ^\circ\text{C}$ ad acqua a $20\ ^\circ\text{C}$ ($c_{\text{ghiaccio}} \approx 2{,}1 \cdot 10^3\ \text{J}/(\text{kg} \cdot \text{K})$) | $Q = c_{\text{ghiaccio}}\,m \cdot 10\ \text{K} + L_{\text{fusione}}\,m + c_{\text{acqua}}\,m \cdot 20\ \text{K}$ |
+{{< /formulario >}}

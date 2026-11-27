@@ -30,3 +30,34 @@ ripasso = ['/vademecum/fisica/forze-equilibrio', '/vademecum/fisica/vettori', '/
     * Chi fornisce la forza centripeta a un'auto in curva? E alla Luna che orbita intorno alla Terra?
 1. Cosa sono i sistemi di riferimento non inerziali? Cos'è una forza apparente?
     * Cosa misura una bilancia in un ascensore che accelera verso l'alto?
+
+{{< formulario >}}
+**Principi della dinamica**
+
+| Relazione | Formula |
+|---|---|
+| Primo principio (sistema inerziale) | $\vec F_{\text{tot}} = \vec 0 \iff \vec v = \text{costante}$ |
+| Secondo principio | $\vec F_{\text{tot}} = m\,\vec a$ |
+| Secondo principio lungo gli assi | $F_{\text{tot},x} = m\,a_x \qquad F_{\text{tot},y} = m\,a_y$ |
+| Unità di misura della forza | $1\ \text{N} = 1\ \text{kg} \cdot \text{m/s}^2$ |
+| Terzo principio (forze su corpi diversi) | $\vec F_{A \to B} = -\vec F_{B \to A}$ |
+
+**Forze**
+
+| Relazione | Formula |
+|---|---|
+| Peso | $P = m\,g \qquad g = 9{,}81\ \text{m/s}^2$ (Terra) $\qquad g_L = 1{,}62\ \text{m/s}^2$ (Luna) |
+| Attrito statico (massimo) | $F_s \le \mu_s\,F_\perp$ |
+| Attrito dinamico | $F_d = \mu_d\,F_\perp$ |
+| Forza centripeta (moto circolare uniforme) | $F_c = m\,\dfrac{v^2}{r} = m\,\omega^2 r$ |
+
+**Applicazioni**
+
+| Relazione | Formula |
+|---|---|
+| Piano inclinato di angolo $\alpha$, senza attrito | $a = g \sin\alpha$ |
+| Piano inclinato con attrito dinamico (corpo in discesa) | $a = g\,(\sin\alpha - \mu_d \cos\alpha)$ |
+| Corpo $m_1$ su piano orizzontale liscio trainato da $m_2$ appeso a una carrucola | $a = \dfrac{m_2}{m_1 + m_2}\,g \qquad T = \dfrac{m_1 m_2}{m_1 + m_2}\,g$ |
+| Due corpi appesi a una carrucola ($m_1 > m_2$) | $a = \dfrac{m_1 - m_2}{m_1 + m_2}\,g \qquad T = \dfrac{2\,m_1 m_2}{m_1 + m_2}\,g$ |
+| Bilancia in ascensore con accelerazione $a$ verso l'alto | $N = m\,(g + a)$ |
+{{< /formulario >}}

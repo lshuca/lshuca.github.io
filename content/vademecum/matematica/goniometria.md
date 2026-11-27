@@ -31,3 +31,63 @@ ripasso = ['/vademecum/matematica/circonferenza', '/vademecum/matematica/funzion
 1. Come si risolvono le disequazioni goniometriche elementari?
     * Come si usa la circonferenza goniometrica per individuare gli intervalli di soluzione?
 1. Come si risolve un triangolo rettangolo con la trigonometria? Cosa affermano i teoremi dei seni e del coseno?
+
+{{< formulario >}}
+**Angoli e funzioni goniometriche**
+
+| Relazione | Formula |
+|---|---|
+| Da gradi a radianti | $\dfrac{\alpha_{\text{rad}}}{\pi} = \dfrac{\alpha^\circ}{180^\circ} \qquad 360^\circ = 2\pi$ |
+| Lunghezza di un arco ($\alpha$ in radianti) | $\ell = r\,\alpha$ |
+| Relazione fondamentale | $\sin^2\alpha + \cos^2\alpha = 1$ |
+| Tangente | $\tan\alpha = \dfrac{\sin\alpha}{\cos\alpha} \qquad \alpha \ne \dfrac{\pi}{2} + k\pi$ |
+| Valori assunti | $-1 \le \sin\alpha \le 1 \qquad -1 \le \cos\alpha \le 1 \qquad \tan\alpha \in \mathbb{R}$ |
+| Coefficiente angolare di una retta inclinata di $\alpha$ sull'asse $x$ | $m = \tan\alpha$ |
+| Coseno dal seno (il segno dipende dal quadrante) | $\cos\alpha = \pm\sqrt{1 - \sin^2\alpha}$ |
+
+**Valori notevoli**
+
+| Relazione | Formula |
+|---|---|
+| $\alpha = 0$ | $\sin\alpha = 0 \qquad \cos\alpha = 1 \qquad \tan\alpha = 0$ |
+| $\alpha = \dfrac{\pi}{6}$ ($30^\circ$) | $\sin\alpha = \dfrac{1}{2} \qquad \cos\alpha = \dfrac{\sqrt{3}}{2} \qquad \tan\alpha = \dfrac{\sqrt{3}}{3}$ |
+| $\alpha = \dfrac{\pi}{4}$ ($45^\circ$) | $\sin\alpha = \dfrac{\sqrt{2}}{2} \qquad \cos\alpha = \dfrac{\sqrt{2}}{2} \qquad \tan\alpha = 1$ |
+| $\alpha = \dfrac{\pi}{3}$ ($60^\circ$) | $\sin\alpha = \dfrac{\sqrt{3}}{2} \qquad \cos\alpha = \dfrac{1}{2} \qquad \tan\alpha = \sqrt{3}$ |
+| $\alpha = \dfrac{\pi}{2}$ ($90^\circ$) | $\sin\alpha = 1 \qquad \cos\alpha = 0 \qquad \tan\alpha \ \text{non definita}$ |
+
+**Angoli associati e grafici**
+
+| Relazione | Formula |
+|---|---|
+| Angoli opposti (coseno pari, seno e tangente dispari) | $\sin(-\alpha) = -\sin\alpha \qquad \cos(-\alpha) = \cos\alpha \qquad \tan(-\alpha) = -\tan\alpha$ |
+| Angoli supplementari | $\sin(\pi - \alpha) = \sin\alpha \qquad \cos(\pi - \alpha) = -\cos\alpha \qquad \tan(\pi - \alpha) = -\tan\alpha$ |
+| Angoli che differiscono di $\pi$ | $\sin(\pi + \alpha) = -\sin\alpha \qquad \cos(\pi + \alpha) = -\cos\alpha \qquad \tan(\pi + \alpha) = \tan\alpha$ |
+| Angoli complementari | $\sin\left(\dfrac{\pi}{2} - \alpha\right) = \cos\alpha \qquad \cos\left(\dfrac{\pi}{2} - \alpha\right) = \sin\alpha$ |
+| Periodicità ($k \in \mathbb{Z}$) | $\sin(\alpha + 2k\pi) = \sin\alpha \qquad \cos(\alpha + 2k\pi) = \cos\alpha \qquad \tan(\alpha + k\pi) = \tan\alpha$ |
+| $y = A \sin(\omega x)$: ampiezza e periodo | $\lvert A \rvert \qquad T = \dfrac{2\pi}{\lvert \omega \rvert}$ |
+
+**Formule di addizione e duplicazione**
+
+| Relazione | Formula |
+|---|---|
+| Seno | $\sin(\alpha \pm \beta) = \sin\alpha\cos\beta \pm \cos\alpha\sin\beta$ |
+| Coseno | $\cos(\alpha \pm \beta) = \cos\alpha\cos\beta \mp \sin\alpha\sin\beta$ |
+| Tangente | $\tan(\alpha \pm \beta) = \dfrac{\tan\alpha \pm \tan\beta}{1 \mp \tan\alpha\tan\beta}$ |
+| Duplicazione | $\sin 2\alpha = 2\sin\alpha\cos\alpha \qquad \cos 2\alpha = \cos^2\alpha - \sin^2\alpha \qquad \tan 2\alpha = \dfrac{2\tan\alpha}{1 - \tan^2\alpha}$ |
+
+**Equazioni elementari** ($k \in \mathbb{Z}$)
+
+| Relazione | Formula |
+|---|---|
+| $\sin x = a$ con $-1 \le a \le 1$ e $\sin\alpha = a$ (impossibile se $\lvert a \rvert > 1$) | $x = \alpha + 2k\pi \ \lor \ x = \pi - \alpha + 2k\pi$ |
+| $\cos x = a$ con $-1 \le a \le 1$ e $\cos\alpha = a$ (impossibile se $\lvert a \rvert > 1$) | $x = \pm\alpha + 2k\pi$ |
+| $\tan x = a$ con $a \in \mathbb{R}$ e $\tan\alpha = a$ | $x = \alpha + k\pi$ |
+
+**Triangoli**
+
+| Relazione | Formula |
+|---|---|
+| Triangolo rettangolo (ipotenusa $a$, cateto $b$ opposto all'angolo $\beta$, cateto $c$ adiacente) | $b = a\sin\beta \qquad c = a\cos\beta \qquad b = c\tan\beta$ |
+| Teorema dei seni | $\dfrac{a}{\sin\alpha} = \dfrac{b}{\sin\beta} = \dfrac{c}{\sin\gamma}$ |
+| Teorema del coseno | $a^2 = b^2 + c^2 - 2bc\cos\alpha$ |
+{{< /formulario >}}

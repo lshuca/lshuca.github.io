@@ -27,3 +27,31 @@ ripasso = ['/vademecum/fisica/magnetismo', '/vademecum/fisica/corrente', '/vadem
     * Che relazione c'è tra il rapporto delle tensioni e il numero di spire?
     * Perché non funziona in corrente continua?
     * Perché l'energia elettrica si trasporta ad alta tensione?
+
+{{< formulario >}}
+**Flusso e legge di Faraday-Neumann-Lenz**
+
+| Relazione | Formula |
+|---|---|
+| Flusso del campo magnetico ($\theta$ tra $\vec B$ e la normale) | $\Phi_B = B\,S\cos\theta \quad [\text{Wb} = \text{T} \cdot \text{m}^2]$ |
+| Legge di Faraday-Neumann-Lenz ($N$ spire) | $\mathcal{E} = -N\,\dfrac{\Delta\Phi_B}{\Delta t}$ |
+| Corrente indotta in un circuito di resistenza $R$ | $i = \dfrac{\lvert \mathcal{E} \rvert}{R}$ |
+| Sbarretta di lunghezza $\ell$ che scorre con velocità $v$ perpendicolare a $\vec B$ | $\lvert \mathcal{E} \rvert = B\,\ell\,v$ |
+
+**Autoinduzione**
+
+| Relazione | Formula |
+|---|---|
+| Induttanza di un solenoide ($N$ spire, sezione $S$, lunghezza $\ell$) | $L = \mu_0\,\dfrac{N^2 S}{\ell} \quad [\text{H}] \qquad \mu_0 = 4\pi \cdot 10^{-7}\ \text{T} \cdot \text{m/A}$ |
+| Forza elettromotrice autoindotta | $\mathcal{E} = -L\,\dfrac{\Delta i}{\Delta t}$ |
+
+**Corrente alternata e trasformatore**
+
+| Relazione | Formula |
+|---|---|
+| Alternatore ($N$ spire di area $S$ che ruotano con velocità angolare $\omega$) | $\mathcal{E}(t) = \mathcal{E}_0 \sin(\omega t) \qquad \mathcal{E}_0 = N\,B\,S\,\omega$ |
+| Valori efficaci | $V_{\text{eff}} = \dfrac{V_0}{\sqrt{2}} \qquad i_{\text{eff}} = \dfrac{i_0}{\sqrt{2}}$ |
+| Rete domestica in Italia | $V_{\text{eff}} = 230\ \text{V} \qquad V_0 \approx 325\ \text{V} \qquad f = 50\ \text{Hz}$ |
+| Trasformatore ideale | $\dfrac{V_2}{V_1} = \dfrac{N_2}{N_1} = \dfrac{i_1}{i_2}$ |
+| Potenza dissipata nella linea di resistenza $R$ (trasporto di potenza $P$ a tensione $V$) | $P_{\text{diss}} = R\,i^2 = R\,\dfrac{P^2}{V^2}$ |
+{{< /formulario >}}

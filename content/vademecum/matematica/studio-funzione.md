@@ -29,3 +29,34 @@ ripasso = ['/vademecum/matematica/funzioni', '/vademecum/matematica/limiti', '/v
 1. Come si determinano i parametri di una funzione in modo che il grafico soddisfi condizioni assegnate (passaggio per un punto, massimo in un punto, asintoto dato)?
 1. Come si risolve un problema di massimo e minimo (ottimizzazione)?
     * Come si sceglie la variabile e si scrive la funzione da ottimizzare? Come si individua il suo dominio?
+
+{{< formulario >}}
+**Prime informazioni e asintoti**
+
+| Relazione | Formula |
+|---|---|
+| Simmetrie: funzione pari; dispari | $f(-x) = f(x) \qquad f(-x) = -f(x)$ |
+| Intersezioni con gli assi | $(0,\ f(0)) \qquad f(x) = 0$ |
+| Asintoto verticale | $x = x_0 \quad \text{se} \ \lim_{x \to x_0^\pm} f(x) = \pm\infty$ |
+| Asintoto orizzontale | $y = l \quad \text{se} \ \lim_{x \to \pm\infty} f(x) = l$ |
+| Asintoto obliquo $y = mx + q$ ($m \ne 0$ e $q$ finiti) | $m = \lim_{x \to \pm\infty} \dfrac{f(x)}{x} \qquad q = \lim_{x \to \pm\infty} [f(x) - mx]$ |
+| Funzione razionale fratta $\dfrac{N(x)}{D(x)}$: asintoto orizzontale; obliquo | $\deg N \le \deg D \qquad \deg N = \deg D + 1$ |
+
+**Derivata prima: monotonia ed estremi**
+
+| Relazione | Formula |
+|---|---|
+| Crescente; decrescente in un intervallo | $f'(x) > 0 \qquad f'(x) < 0$ |
+| Condizione necessaria (non sufficiente) per un estremo relativo in un punto interno, se $f$ è derivabile | $f'(x_0) = 0$ |
+| Massimo relativo; minimo relativo (cambio di segno di $f'$ in $x_0$) | $f':\ + \to - \qquad f':\ - \to +$ |
+| Punto stazionario in cui $f'$ non cambia segno: flesso a tangente orizzontale | $f'(x_0) = 0 \quad \text{senza cambio di segno}$ |
+| Massimo e minimo assoluti di $f$ continua in $[a, b]$: si confrontano i valori | $f(a) \qquad f(b) \qquad f(x_i) \ \text{con} \ f'(x_i) = 0 \ \text{o non esistente}$ |
+
+**Derivata seconda: concavità e flessi**
+
+| Relazione | Formula |
+|---|---|
+| Concavità verso l'alto; verso il basso | $f''(x) > 0 \qquad f''(x) < 0$ |
+| Flesso: $f''$ cambia segno in $x_0$ | $f''(x_0) = 0$ |
+| Flesso a tangente orizzontale; obliqua | $f'(x_0) = 0 \qquad f'(x_0) \ne 0$ |
+{{< /formulario >}}

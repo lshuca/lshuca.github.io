@@ -172,39 +172,8 @@
 
 /* vademecum */
 
-.content p.vademecum-riepilogo {
-    border: 1px solid #000000;
-    text-align: left;
-    font-size: .95rem;
-    padding: .4rem .8rem;
-}
-
-.vademecum-riepilogo button {
-    background-color: #FAFAFA;
-    border: 1px solid #000000;
-    cursor: pointer;
-    font-family: inherit;
-    font-size: .9rem;
-    margin-left: .5rem;
-    padding: 0 .5rem;
-}
-
 .content.vademecum > ol > li {
     margin-bottom: .6rem;
-}
-
-.content.vademecum .vademecum-casella {
-    accent-color: #AA0000;
-    margin-right: .5rem;
-    transform: translateY(1px);
-}
-
-.content.vademecum > ol > li.saputa {
-    color: #575C61;
-}
-
-.vademecum-indice small {
-    color: gray;
 }
 
 /* menu a tendina */
@@ -444,4 +413,62 @@
 
 .scheda p:not(.teoria) + p.teoria {
     margin-top: .6rem;
+}
+
+/* formulario del vademecum */
+
+.formulario {
+    background-color: #FFFFFF;
+    border: 1px solid #000000;
+    margin: 2rem 0 1rem;
+    padding: .2rem 1rem 1rem;
+}
+
+.formulario > h2 {
+    margin-top: .8rem;
+}
+
+.formulario p {
+    margin: 1rem 0 .3rem;
+    text-align: left;
+}
+
+.formulario table {
+    border-collapse: collapse;
+    display: table;
+    margin: .3rem 0 .6rem;
+    width: 100%;
+}
+
+.formulario thead {
+    display: none;
+}
+
+.formulario td {
+    border: none;
+    border-bottom: 1px solid #E4E4E4;
+    padding: .45rem .5rem;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.formulario td:first-child {
+    color: #575C61;
+    width: 42%;
+}
+
+.formulario tr:last-child td {
+    border-bottom: none;
+}
+
+@media screen and (max-width: 600px) {
+    .formulario td {
+        display: block;
+        width: auto !important;
+    }
+
+    .formulario td:first-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
 }

@@ -119,7 +119,19 @@ draft = true        # finché è in bozza non viene pubblicata
 +++
 ```
 
-Le domande sono un elenco numerato, con eventuali sottodomande puntate: accanto a ogni domanda numerata compare la casella "so rispondere". Le bozze si vedono in locale con `hugo server -D`.
+Le domande sono un elenco numerato, con eventuali sottodomande puntate. In fondo alla pagina c'è il formulario dell'argomento, scritto con lo shortcode `formulario` come tabelle a due colonne:
+
+```
+{{< formulario >}}
+**Componenti cartesiane**
+
+| Relazione | Formula |
+|---|---|
+| Componente lungo $x$ | $v_x = v \cos\theta$ |
+{{< /formulario >}}
+```
+
+L'intestazione delle tabelle non viene mostrata. Dentro le tabelle il carattere `|` va evitato anche nelle formule: per il valore assoluto si usa `\lvert x \rvert`, per la norma `\Vert \vec v \Vert`. Le bozze si vedono in locale con `hugo server -D`.
 
 ## Aggiungere un'edizione della NNLC
 

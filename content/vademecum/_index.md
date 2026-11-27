@@ -11,6 +11,6 @@ La maggior parte degli argomenti presenti nel curriculum è propedeutica a un al
 
 Considerate questo passo non come un esame, ma come l'opportunità di assicurarvi di avere tutti gli attrezzi necessari per costruire con successo il vostro percorso.
 
-Accanto a ogni domanda c'è una casella da spuntare quando sapete rispondere: il segno resta salvato in questo browser, così potete riprendere da dove eravate rimasti.
+In fondo a ogni argomento trovate il formulario: le definizioni, le leggi e le formule che dovete conoscere. Usatelo per ripassare dopo aver provato a rispondere alle domande, non al posto delle domande.
 
 Buono studio!

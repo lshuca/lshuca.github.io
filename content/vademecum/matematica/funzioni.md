@@ -27,3 +27,41 @@ ripasso = ['/vademecum/matematica/disequazioni', '/vademecum/matematica/sistemi'
 1. Come cambia il grafico di $y = f(x)$ con le trasformazioni geometriche?
     * Come si ottengono i grafici di $y = f(x) + k$, $y = f(x - h)$, $y = -f(x)$, $y = f(-x)$, $y = |f(x)|$?
 1. Quali informazioni si possono leggere dal grafico di una funzione (dominio, immagine, zeri, segno, monotonia, simmetrie)?
+
+{{< formulario >}}
+**Dominio**
+
+| Relazione | Formula |
+|---|---|
+| Frazione | $\dfrac{A(x)}{B(x)}:\ B(x) \ne 0$ |
+| Radice di indice pari | $\sqrt[n]{A(x)},\ n \text{ pari}:\ A(x) \ge 0$ |
+| Radice di indice dispari (nessuna condizione aggiuntiva) | $\sqrt[n]{A(x)},\ n \text{ dispari}:\ x \in D_A$ |
+| Logaritmo | $\log_a A(x):\ A(x) > 0$ |
+
+**Intersezioni e simmetrie**
+
+| Relazione | Formula |
+|---|---|
+| Intersezioni con l'asse $y$ (al più una, se $0 \in D$) e con l'asse $x$ | $(0,\ f(0)) \qquad f(x) = 0$ |
+| Funzione pari (grafico simmetrico rispetto all'asse $y$) | $f(-x) = f(x) \quad \forall x \in D$ |
+| Funzione dispari (grafico simmetrico rispetto all'origine) | $f(-x) = -f(x) \quad \forall x \in D$ |
+| Funzione periodica di periodo $T$ | $f(x + T) = f(x)$ |
+
+**Proprietà**
+
+| Relazione | Formula |
+|---|---|
+| Crescente; decrescente in un intervallo $I$ | $x_1 < x_2 \implies f(x_1) < f(x_2) \qquad x_1 < x_2 \implies f(x_1) > f(x_2)$ |
+| Iniettiva | $x_1 \ne x_2 \implies f(x_1) \ne f(x_2)$ |
+| Suriettiva su $C$ | $\forall y \in C \ \ \exists\, x \in D : f(x) = y$ |
+| Funzione inversa di una biettiva (grafico simmetrico rispetto a $y = x$) | $y = f(x) \iff x = f^{-1}(y)$ |
+| Funzione composta (in generale non commutativa) | $(g \circ f)(x) = g(f(x))$ |
+
+**Trasformazioni del grafico di** $y = f(x)$
+
+| Relazione | Formula |
+|---|---|
+| Traslazione verticale di $k$; orizzontale di $h$ | $y = f(x) + k \qquad y = f(x - h)$ |
+| Simmetria rispetto all'asse $x$; rispetto all'asse $y$ | $y = -f(x) \qquad y = f(-x)$ |
+| Valore assoluto: le parti sotto l'asse $x$ si ribaltano sopra | $y = \lvert f(x) \rvert$ |
+{{< /formulario >}}

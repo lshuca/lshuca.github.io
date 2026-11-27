@@ -12,7 +12,7 @@
     {{ $c := slice }}{{ range .Params.classi | default (slice .Params.anno) }}{{ $c = $c | append (index $nomi (string .)) }}{{ end }}
     classe {{ delimit $c ", " " e " }}
   </p>
-  <article class="content vademecum" data-vademecum="{{ .RelPermalink }}">
+  <article class="content vademecum">
     {{ .Content }}
   </article>
 
@@ -28,5 +28,4 @@
   {{ end }}
 
 </main>
-<script src="{{ "js/vademecum.js" | relURL }}" defer></script>
 {{ end }}

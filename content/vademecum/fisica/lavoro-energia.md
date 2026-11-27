@@ -29,3 +29,35 @@ ripasso = ['/vademecum/fisica/dinamica', '/vademecum/fisica/forze-equilibrio', '
     * Come si scelgono lo stato iniziale e lo stato finale?
     * Quando conviene usare l'energia invece del secondo principio della dinamica?
 1. Cosa afferma il principio di conservazione dell'energia in generale? In quali forme si può trasformare l'energia?
+
+{{< formulario >}}
+**Lavoro e potenza**
+
+| Relazione | Formula |
+|---|---|
+| Lavoro di una forza costante ($\alpha$ tra forza e spostamento) | $W = \vec F \cdot \vec s = F\,s\cos\alpha \quad [\text{J} = \text{N} \cdot \text{m}]$ |
+| Segno del lavoro | $W > 0$ se $\alpha < 90^\circ \qquad W = 0$ se $\alpha = 90^\circ \qquad W < 0$ se $\alpha > 90^\circ$ |
+| Lavoro dal grafico forza-spostamento | $W = \text{area sottesa al grafico } F\text{-}s$ |
+| Lavoro della forza elastica (da allungamento $x_i$ a $x_f$) | $W_e = \dfrac{1}{2}\,k\,x_i^2 - \dfrac{1}{2}\,k\,x_f^2$ |
+| Potenza | $P = \dfrac{W}{\Delta t} \quad [\text{W} = \text{J/s}] \qquad P = F\,v$ (forza parallela alla velocità) |
+| Kilowattora (unità di energia) | $1\ \text{kWh} = 3{,}6 \cdot 10^6\ \text{J}$ |
+
+**Energia cinetica ed energia potenziale**
+
+| Relazione | Formula |
+|---|---|
+| Energia cinetica | $K = \dfrac{1}{2}\,m\,v^2$ |
+| Teorema dell'energia cinetica | $W_{\text{tot}} = \Delta K = K_f - K_i$ |
+| Energia potenziale gravitazionale (quota $h$ dal livello di riferimento) | $U_g = m\,g\,h \qquad g = 9{,}81\ \text{m/s}^2$ |
+| Energia potenziale elastica | $U_e = \dfrac{1}{2}\,k\,x^2$ |
+| Lavoro di una forza conservativa | $W = -\Delta U = U_i - U_f$ |
+
+**Conservazione dell'energia**
+
+| Relazione | Formula |
+|---|---|
+| Energia meccanica | $E = K + U$ |
+| Conservazione (solo forze conservative) | $K_i + U_i = K_f + U_f$ |
+| Velocità dopo una discesa di dislivello $h$ partendo da fermo | $v = \sqrt{2\,g\,h}$ |
+| Con attrito: variazione dell'energia meccanica | $E_f - E_i = W_{\text{attr}} < 0 \qquad \lvert W_{\text{attr}} \rvert = \mu_d\,F_\perp\,d$ |
+{{< /formulario >}}

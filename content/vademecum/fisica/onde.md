@@ -27,3 +27,27 @@ ripasso = ['/vademecum/fisica/moto-armonico', '/vademecum/matematica/goniometria
     * Se l'intensità diventa dieci volte maggiore, di quanto aumenta il livello sonoro?
 1. Cos'è l'eco? Come si usa per misurare una distanza?
 1. Cos'è l'effetto Doppler? Perché la sirena di un'ambulanza sembra cambiare tono quando passa?
+
+{{< formulario >}}
+**Grandezze di un'onda periodica**
+
+| Relazione | Formula |
+|---|---|
+| Frequenza e periodo | $f = \dfrac{1}{T} \quad [\text{Hz}]$ |
+| Velocità di propagazione (passando da un mezzo a un altro $f$ resta uguale, cambiano $v$ e $\lambda$) | $v = \dfrac{\lambda}{T} = \lambda\,f$ |
+| Onda armonica che si propaga nel verso positivo dell'asse $x$ | $y(x, t) = A\cos\!\left(\dfrac{2\pi}{\lambda}\,x - \dfrac{2\pi}{T}\,t\right)$ |
+| Interferenza di due sorgenti in fase (differenza di cammino $\Delta d$, $n$ intero) | costruttiva: $\Delta d = n\,\lambda \qquad$ distruttiva: $\Delta d = \left(n + \dfrac{1}{2}\right)\lambda$ |
+| Onde stazionarie in una corda di lunghezza $L$ fissata agli estremi ($n = 1, 2, 3, \dots$) | $\lambda_n = \dfrac{2L}{n} \qquad f_n = n\,\dfrac{v}{2L}$ |
+
+**Suono**
+
+| Relazione | Formula |
+|---|---|
+| Velocità del suono nell'aria (a $20\ ^\circ\text{C}$) | $v \approx 343\ \text{m/s}$ |
+| Frequenze udibili | $20\ \text{Hz} \le f \le 20\ \text{kHz}$ |
+| Intensità (potenza per unità di superficie); sorgente puntiforme | $I = \dfrac{P}{S} \quad [\text{W/m}^2] \qquad I = \dfrac{P}{4\pi r^2}$ |
+| Livello di intensità sonora | $L = 10\,\log_{10}\dfrac{I}{I_0} \quad [\text{dB}] \qquad I_0 = 10^{-12}\ \text{W/m}^2$ |
+| Intensità dieci volte maggiore | $I' = 10\,I \implies L' = L + 10\ \text{dB}$ |
+| Distanza dall'ostacolo con l'eco (tempo di andata e ritorno $\Delta t$) | $d = \dfrac{v\,\Delta t}{2}$ |
+| Effetto Doppler (segni superiori se sorgente e osservatore si avvicinano) | $f' = f\,\dfrac{v \pm v_{\text{oss}}}{v \mp v_{\text{sorg}}}$ |
+{{< /formulario >}}

@@ -26,3 +26,34 @@ ripasso = ['/vademecum/fisica/dinamica', '/vademecum/fisica/lavoro-energia', '/v
 1. Come si studia un urto in due dimensioni?
     * Perché bisogna scrivere la conservazione della quantità di moto separatamente lungo $x$ e lungo $y$?
 1. Cos'è il centro di massa di un sistema? Come si muove se il sistema è isolato?
+
+{{< formulario >}}
+**Quantità di moto e impulso**
+
+| Relazione | Formula |
+|---|---|
+| Quantità di moto (vettore) | $\vec p = m\,\vec v \quad [\text{kg} \cdot \text{m/s}]$ |
+| Impulso di una forza costante | $\vec I = \vec F\,\Delta t \quad [\text{N} \cdot \text{s}]$ |
+| Teorema dell'impulso | $\vec I = \Delta\vec p = \vec p_f - \vec p_i$ |
+| Impulso dal grafico forza-tempo | $I = \text{area sottesa al grafico } F\text{-}t$ |
+| Secondo principio della dinamica | $\vec F_{\text{tot}} = \dfrac{\Delta\vec p}{\Delta t}$ |
+
+**Conservazione e urti**
+
+| Relazione | Formula |
+|---|---|
+| Conservazione della quantità di moto (sistema isolato) | $\vec p_{\text{tot}, i} = \vec p_{\text{tot}, f}$ |
+| Rinculo (sistema inizialmente fermo) | $m_1\,\vec v_1 + m_2\,\vec v_2 = \vec 0 \qquad v_2 = -\dfrac{m_1}{m_2}\,v_1$ |
+| Urto completamente anelastico (i corpi restano uniti) | $m_1 v_1 + m_2 v_2 = (m_1 + m_2)\,V \qquad V = \dfrac{m_1 v_1 + m_2 v_2}{m_1 + m_2}$ |
+| Energia cinetica dissipata in un urto anelastico | $K_i - K_f > 0$ |
+| Urto elastico: si conservano quantità di moto ed energia cinetica | $m_1 v_1 + m_2 v_2 = m_1 v_1' + m_2 v_2' \qquad \dfrac{1}{2} m_1 v_1^2 + \dfrac{1}{2} m_2 v_2^2 = \dfrac{1}{2} m_1 v_1'^2 + \dfrac{1}{2} m_2 v_2'^2$ |
+| Urto elastico con il secondo corpo fermo | $v_1' = \dfrac{m_1 - m_2}{m_1 + m_2}\,v_1 \qquad v_2' = \dfrac{2\,m_1}{m_1 + m_2}\,v_1$ |
+| Urto in due dimensioni | $p_{x,i} = p_{x,f} \qquad p_{y,i} = p_{y,f}$ |
+
+**Centro di massa**
+
+| Relazione | Formula |
+|---|---|
+| Posizione del centro di massa | $x_{cm} = \dfrac{m_1 x_1 + m_2 x_2 + \dots}{m_1 + m_2 + \dots}$ |
+| Velocità del centro di massa (costante se il sistema è isolato) | $\vec v_{cm} = \dfrac{\vec p_{\text{tot}}}{M}$ |
+{{< /formulario >}}

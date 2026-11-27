@@ -27,3 +27,32 @@ ripasso = ['/vademecum/fisica/moto-piano', '/vademecum/fisica/dinamica', '/vadem
     * Quanto vale l'energia meccanica totale di un oscillatore armonico?
 1. Cosa succede a un'oscillazione in presenza di attrito? Cos'è un'oscillazione smorzata?
 1. Cosa sono le oscillazioni forzate? Cos'è la risonanza? Quali esempi conoscete?
+
+{{< formulario >}}
+**Leggi orarie**
+
+| Relazione | Formula |
+|---|---|
+| Posizione ($A$ ampiezza, $\varphi_0$ fase iniziale) | $x(t) = A\cos(\omega t + \varphi_0)$ |
+| Velocità | $v(t) = -\omega A\sin(\omega t + \varphi_0)$ |
+| Accelerazione | $a(t) = -\omega^2 A\cos(\omega t + \varphi_0)$ |
+| Pulsazione, periodo e frequenza | $\omega = \dfrac{2\pi}{T} = 2\pi f \qquad f = \dfrac{1}{T} \quad [\text{rad/s}],\ [\text{s}],\ [\text{Hz}]$ |
+| Relazione tra accelerazione e spostamento | $a = -\omega^2 x$ |
+| Valori massimi (velocità al centro, accelerazione agli estremi) | $v_{\max} = \omega A \qquad a_{\max} = \omega^2 A$ |
+
+**Oscillatori**
+
+| Relazione | Formula |
+|---|---|
+| Massa attaccata a una molla (non dipende dall'ampiezza) | $\omega = \sqrt{\dfrac{k}{m}} \qquad T = 2\pi\sqrt{\dfrac{m}{k}}$ |
+| Pendolo semplice, piccole oscillazioni (non dipende dalla massa) | $T = 2\pi\sqrt{\dfrac{\ell}{g}}$ |
+| Misura di $g$ con il pendolo | $g = \dfrac{4\pi^2\,\ell}{T^2}$ |
+
+**Energia**
+
+| Relazione | Formula |
+|---|---|
+| Energia meccanica di un oscillatore (molla) | $E = \dfrac{1}{2}\,m\,v^2 + \dfrac{1}{2}\,k\,x^2 = \dfrac{1}{2}\,k\,A^2$ |
+| Energia cinetica massima (al centro) ed energia potenziale massima (agli estremi) | $K_{\max} = \dfrac{1}{2}\,m\,v_{\max}^2 = \dfrac{1}{2}\,k\,A^2 = U_{\max}$ |
+| Frequenza propria (risonanza quando la forzante ha questa frequenza) | $f_0 = \dfrac{1}{2\pi}\sqrt{\dfrac{k}{m}}$ |
+{{< /formulario >}}

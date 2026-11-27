@@ -24,7 +24,7 @@
     <h3>Classe {{ $nome }}</h3>
     <ul class="vademecum-indice">
       {{ range .ByWeight }}
-      <li><a href="{{ .RelPermalink }}" data-vademecum="{{ .RelPermalink }}">{{ .Title }}</a> <small class="vademecum-stato"></small></li>
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
       {{ end }}
     </ul>
     {{ end }}
@@ -33,5 +33,4 @@
     {{ end }}
   </article>
 </main>
-<script src="{{ "js/vademecum.js" | relURL }}" defer></script>
 {{ end }}

@@ -1,0 +1,10 @@
+{{- /*
+  Formulario di un argomento del vademecum.
+  Il contenuto è markdown: tabelle a due colonne (| Relazione | Formula |) ed eventuali
+  sottotitoli in grassetto. Nelle tabelle non usare il carattere | dentro le formule:
+  scrivere \lvert x \rvert per il valore assoluto e \Vert v \Vert per la norma.
+*/ -}}
+<section class="formulario">
+  <h2>Formulario</h2>
+  {{ .Inner | .Page.RenderString (dict "display" "block") }}
+</section>
