@@ -3,7 +3,7 @@ title = "Equazioni di primo grado"
 disciplina = 'matematica'
 anno = 1
 classi = [1]
-weight = 30
+weight = 20
 +++
 
 1. Qual è la forma normale di un'equazione di primo grado e come si risolve?

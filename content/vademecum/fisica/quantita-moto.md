@@ -3,7 +3,7 @@ title = "Quantità di moto e urti"
 disciplina = 'fisica'
 anno = 4
 classi = [4]
-weight = 30
+weight = 40
 ripasso = ['/vademecum/fisica/dinamica', '/vademecum/fisica/lavoro-energia', '/vademecum/fisica/vettori', '/pages/pyphysics/vectors/gen_vec_sum', '/pages/pyphysics/vectors/vec_cartesian']
 +++
 

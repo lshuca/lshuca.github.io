@@ -2,7 +2,7 @@
 title = "Circonferenza"
 disciplina = 'matematica'
 anno = 3
-classi = [3, 4]
+classi = [3]
 weight = 50
 ripasso = ['/vademecum/matematica/punti-segmenti', '/vademecum/matematica/rette', '/vademecum/matematica/sistemi', '/vademecum/matematica/equazioni-secondo-grado', '/pages/pymath/cartesian/circonferenza/circ_intro']
 +++

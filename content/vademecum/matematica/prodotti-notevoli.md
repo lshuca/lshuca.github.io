@@ -2,8 +2,8 @@
 title = "Prodotti notevoli e scomposizioni"
 disciplina = 'matematica'
 anno = 1
-classi = [1, 3]
-weight = 20
+classi = [1]
+weight = 10
 +++
 
 1. Come si calcola il seguente prodotto notevole?

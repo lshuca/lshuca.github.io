@@ -5,6 +5,7 @@ anno = 4
 classi = [4]
 weight = 60
 ripasso = ['/vademecum/fisica/moto-armonico', '/vademecum/matematica/goniometria', '/strumenti/moto-armonico', '/strumenti/funzioni-goniometriche', '/strumenti/chladni']
+draft = true
 +++
 
 1. Cos'è un'onda? Cosa trasporta e cosa non trasporta?

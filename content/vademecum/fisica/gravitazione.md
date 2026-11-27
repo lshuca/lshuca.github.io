@@ -5,6 +5,7 @@ anno = 4
 classi = [4]
 weight = 40
 ripasso = ['/vademecum/fisica/dinamica', '/vademecum/fisica/moto-piano', '/vademecum/fisica/lavoro-energia', '/vademecum/matematica/ellisse']
+draft = true
 +++
 
 1. Quali sono le differenze tra il modello geocentrico e il modello eliocentrico? Quale contributo hanno dato Copernico e Galileo?

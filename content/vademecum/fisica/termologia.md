@@ -3,7 +3,7 @@ title = "Termologia e calorimetria"
 disciplina = 'fisica'
 anno = 4
 classi = [4]
-weight = 80
+weight = 50
 ripasso = ['/vademecum/fisica/grandezze-misure', '/vademecum/fisica/lavoro-energia']
 +++
 

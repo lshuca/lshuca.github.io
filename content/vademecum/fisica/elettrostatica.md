@@ -4,7 +4,7 @@ disciplina = 'fisica'
 anno = 5
 classi = [5]
 weight = 10
-ripasso = ['/vademecum/fisica/vettori', '/vademecum/fisica/gravitazione', '/pages/pyphysics/vectors/gen_vec_sum', '/pages/pyphysics/electromagnetism/efield_intro', '/pages/pyphysics/electromagnetism/efield_punti', '/pages/pyphysics/electromagnetism/efield_filo', '/pages/pyphysics/electromagnetism/efield_piano', '/pages/pyphysics/electromagnetism/efield_sfera', '/strumenti/campo-elettrico']
+ripasso = ['/vademecum/fisica/vettori', '/pages/pyphysics/vectors/gen_vec_sum', '/pages/pyphysics/electromagnetism/efield_intro', '/pages/pyphysics/electromagnetism/efield_punti', '/pages/pyphysics/electromagnetism/efield_filo', '/pages/pyphysics/electromagnetism/efield_piano', '/pages/pyphysics/electromagnetism/efield_sfera', '/strumenti/campo-elettrico']
 +++
 
 1. Cos'è la carica elettrica? Qual è la sua unità di misura?

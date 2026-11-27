@@ -5,6 +5,7 @@ anno = 4
 classi = [4]
 weight = 70
 ripasso = ['/vademecum/fisica/forze-equilibrio', '/vademecum/fisica/grandezze-misure', '/pages/pyphysics/equilibrium/intro_forces', '/pages/pyphysics/equilibrium/intro_eq']
+draft = true
 +++
 
 1. Cos'è un fluido? Che differenza c'è tra liquidi e gas?

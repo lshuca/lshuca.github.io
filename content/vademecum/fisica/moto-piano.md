@@ -1,9 +1,9 @@
 +++
 title = "Moto parabolico e moto circolare"
 disciplina = 'fisica'
-anno = 3
-classi = [3, 4]
-weight = 60
+anno = 4
+classi = [4]
+weight = 10
 ripasso = ['/vademecum/fisica/vettori', '/vademecum/fisica/cinematica', '/vademecum/matematica/parabola', '/pages/pyphysics/vectors/vec_scomp', '/strumenti/moto-parabolico', '/strumenti/moto-armonico']
 +++
 

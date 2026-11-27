@@ -1,17 +1,18 @@
 +++
-title = "Divisione tra polinomi e frazioni algebriche"
+title = "Frazioni algebriche e scomposizioni"
 disciplina = 'matematica'
 anno = 3
 classi = [3]
 weight = 10
 ripasso = ['/vademecum/matematica/prodotti-notevoli']
-draft = true
 +++
 
 1. Come si esegue la divisione tra due polinomi? Cosa sono quoziente e resto?
 1. Cosa dice il teorema del resto? E il teorema di Ruffini?
     * Come si usa la regola di Ruffini per scomporre un polinomio?
     * Come si scelgono gli zeri da provare?
+1. Quali metodi di scomposizione conoscete (raccoglimento totale e parziale, prodotti notevoli, trinomio di secondo grado, Ruffini)? In che ordine conviene provarli?
+    * Quando un polinomio si dice irriducibile?
 1. Come si calcolano MCD e mcm tra polinomi?
 1. Cos'è una frazione algebrica? Cosa sono le sue condizioni di esistenza?
 1. Come si semplifica una frazione algebrica?
@@ -27,6 +28,16 @@ draft = true
 | Teorema del resto: resto della divisione $P(x) : (x - \alpha)$ | $R = P(\alpha)$ |
 | Teorema di Ruffini | $P(\alpha) = 0 \iff P(x) = (x - \alpha)\,Q(x)$ |
 | Zeri razionali da provare ($p$ divisore del termine noto, $q$ divisore del coefficiente direttivo) | $\alpha = \pm\dfrac{p}{q}$ |
+
+**Scomposizione** (si provano i metodi in quest'ordine)
+
+| Relazione | Formula |
+|---|---|
+| Raccoglimento totale | $ab + ac = a\,(b + c)$ |
+| Raccoglimento parziale | $ax + ay + bx + by = (a + b)(x + y)$ |
+| Prodotti notevoli | $a^2 - b^2 = (a + b)(a - b) \qquad a^2 \pm 2ab + b^2 = (a \pm b)^2$ |
+| Trinomio di secondo grado con radici $x_1$, $x_2$ | $ax^2 + bx + c = a\,(x - x_1)(x - x_2)$ |
+| Ruffini: se $P(k) = 0$ allora | $P(x) = (x - k)\,Q(x)$ |
 
 **Frazioni algebriche**
 

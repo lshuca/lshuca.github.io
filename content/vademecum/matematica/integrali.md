@@ -5,6 +5,7 @@ anno = 5
 classi = [5]
 weight = 40
 ripasso = ['/vademecum/matematica/derivate', '/vademecum/matematica/studio-funzione', '/vademecum/fisica/cinematica', '/vademecum/fisica/lavoro-energia']
+draft = true
 +++
 
 1. Cos'è una primitiva di una funzione? Perché una funzione ha infinite primitive?

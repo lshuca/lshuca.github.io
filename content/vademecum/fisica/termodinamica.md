@@ -5,6 +5,7 @@ anno = 4
 classi = [4]
 weight = 90
 ripasso = ['/vademecum/fisica/termologia', '/vademecum/fisica/lavoro-energia', '/vademecum/fisica/fluidi']
+draft = true
 +++
 
 1. Quali grandezze descrivono lo stato di un gas? Cos'è un gas perfetto?

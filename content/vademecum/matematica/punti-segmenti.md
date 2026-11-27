@@ -3,7 +3,7 @@ title = "Punti e segmenti"
 disciplina = 'matematica'
 anno = 2
 classi = [2]
-weight = 50
+weight = 30
 ripasso = ['/pages/pymath/cartesian/intro_cart', '/pages/pymath/cartesian/points_segments']
 +++
 

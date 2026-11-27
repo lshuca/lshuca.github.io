@@ -5,6 +5,7 @@ anno = 5
 classi = [5]
 weight = 50
 ripasso = ['/vademecum/fisica/magnetismo', '/vademecum/fisica/corrente', '/vademecum/fisica/moto-armonico', '/pages/pyphysics/electromagnetism/bfield_intro', '/strumenti/forza-lorentz', '/strumenti/funzioni-goniometriche']
+draft = true
 +++
 
 1. Cos'è il flusso del campo magnetico attraverso una superficie? Qual è la sua unità di misura?

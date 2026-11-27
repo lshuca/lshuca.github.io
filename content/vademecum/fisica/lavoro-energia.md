@@ -3,7 +3,7 @@ title = "Lavoro ed energia"
 disciplina = 'fisica'
 anno = 4
 classi = [4]
-weight = 20
+weight = 30
 ripasso = ['/vademecum/fisica/dinamica', '/vademecum/fisica/forze-equilibrio', '/pages/pyphysics/vectors/vec_product_scalar']
 +++
 

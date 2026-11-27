@@ -3,7 +3,7 @@ title = "Principi della dinamica"
 disciplina = 'fisica'
 anno = 4
 classi = [4]
-weight = 10
+weight = 20
 ripasso = ['/vademecum/fisica/forze-equilibrio', '/vademecum/fisica/vettori', '/vademecum/fisica/cinematica', '/vademecum/fisica/moto-piano', '/pages/pyphysics/equilibrium/intro_forces', '/pages/pyphysics/equilibrium/eq_piano_inclinato']
 +++
 

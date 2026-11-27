@@ -2,7 +2,7 @@
 title = "Disequazioni"
 disciplina = 'matematica'
 anno = 2
-classi = [2, 3]
+classi = [2]
 weight = 10
 ripasso = ['/pages/pymath/algebra/absval_diseq']
 +++

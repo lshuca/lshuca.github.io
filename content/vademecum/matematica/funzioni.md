@@ -2,9 +2,9 @@
 title = "Funzioni"
 disciplina = 'matematica'
 anno = 4
-classi = [4, 5]
-weight = 20
-ripasso = ['/vademecum/matematica/disequazioni', '/vademecum/matematica/sistemi', '/vademecum/matematica/rette', '/vademecum/matematica/parabola', '/vademecum/matematica/iperbole', '/pages/pymath/algebra/absval_graph']
+classi = [4]
+weight = 10
+ripasso = ['/vademecum/matematica/disequazioni', '/vademecum/matematica/sistemi', '/vademecum/matematica/rette', '/vademecum/matematica/parabola', '/pages/pymath/algebra/absval_graph']
 +++
 
 1. Cos'è una funzione reale di variabile reale? Cosa sono dominio, codominio e immagine?

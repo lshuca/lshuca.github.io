@@ -5,6 +5,7 @@ anno = 4
 classi = [4]
 weight = 10
 ripasso = ['/vademecum/matematica/circonferenza', '/vademecum/matematica/parabola', '/vademecum/matematica/sistemi', '/pages/pymath/cartesian/ellisse/ellisse_intro', '/pages/pymath/cartesian/circonferenza/circ_intro']
+draft = true
 +++
 
 1. Come si definisce l'ellisse come luogo geometrico?

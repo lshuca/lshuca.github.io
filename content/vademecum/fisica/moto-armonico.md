@@ -5,6 +5,7 @@ anno = 4
 classi = [4]
 weight = 50
 ripasso = ['/vademecum/fisica/moto-piano', '/vademecum/fisica/dinamica', '/vademecum/fisica/lavoro-energia', '/vademecum/matematica/goniometria', '/strumenti/moto-armonico', '/strumenti/funzioni-goniometriche']
+draft = true
 +++
 
 1. Come si ottiene il moto armonico come proiezione di un moto circolare uniforme?

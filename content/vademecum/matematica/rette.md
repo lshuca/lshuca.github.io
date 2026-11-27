@@ -3,7 +3,7 @@ title = "Rette"
 disciplina = 'matematica'
 anno = 2
 classi = [2]
-weight = 60
+weight = 40
 ripasso = ['/pages/pymath/cartesian/rette/rette_intro', '/pages/pymath/cartesian/rette/rette_impl_espl', '/pages/pymath/cartesian/rette/rette_eser', '/pages/pymath/cartesian/rette/rette_fasci', '/pages/pymath/cartesian/rette/rette_form']
 +++
 

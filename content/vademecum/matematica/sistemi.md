@@ -2,7 +2,7 @@
 title = "Sistemi di equazioni e disequazioni"
 disciplina = 'matematica'
 anno = 2
-classi = [2, 3]
+classi = [2]
 weight = 20
 +++
 

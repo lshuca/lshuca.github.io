@@ -5,6 +5,7 @@ anno = 4
 classi = [4]
 weight = 15
 ripasso = ['/vademecum/matematica/ellisse', '/vademecum/matematica/rette', '/vademecum/matematica/sistemi', '/pages/pymath/cartesian/iperbole/iperbole_intro', '/pages/pymath/cartesian/ellisse/ellisse_intro']
+draft = true
 +++
 
 1. Come si definisce l'iperbole come luogo geometrico? Che differenza c'è con la definizione dell'ellisse?

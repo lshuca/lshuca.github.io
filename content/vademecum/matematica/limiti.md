@@ -4,7 +4,7 @@ disciplina = 'matematica'
 anno = 5
 classi = [5]
 weight = 10
-ripasso = ['/vademecum/matematica/funzioni', '/vademecum/matematica/disequazioni', '/vademecum/matematica/esponenziali-logaritmi', '/vademecum/matematica/goniometria', '/vademecum/matematica/iperbole']
+ripasso = ['/vademecum/matematica/funzioni', '/vademecum/matematica/disequazioni', '/vademecum/matematica/esponenziali-logaritmi', '/vademecum/matematica/goniometria']
 +++
 
 1. Cosa sono un intervallo, un intorno di un punto e un punto di accumulazione?

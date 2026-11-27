@@ -2,8 +2,8 @@
 title = "Goniometria"
 disciplina = 'matematica'
 anno = 4
-classi = [4, 5]
-weight = 40
+classi = [4]
+weight = 30
 ripasso = ['/vademecum/matematica/circonferenza', '/vademecum/matematica/funzioni', '/vademecum/fisica/vettori', '/pages/pyphysics/vectors/vec_goniometry', '/pages/pyphysics/vectors/vec_scomp', '/strumenti/funzioni-goniometriche']
 +++
 

@@ -3,7 +3,7 @@ title = "Esponenziali e logaritmi"
 disciplina = 'matematica'
 anno = 4
 classi = [4]
-weight = 30
+weight = 20
 ripasso = ['/vademecum/matematica/funzioni', '/vademecum/matematica/disequazioni', '/vademecum/matematica/equazioni-secondo-grado', '/strumenti/esponenziali-logaritmi']
 +++
 
