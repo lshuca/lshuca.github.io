@@ -7,9 +7,13 @@ weight = 30
 +++
 
 1. Come si applica la legge di annullamento del prodotto?
+    > Un prodotto vale zero se e solo se almeno uno dei fattori vale zero: si porta tutto al primo membro, si scompone in fattori e si pone uguale a zero ciascun fattore, risolvendo equazioni di grado più basso.
 1. Quale è la strategia generale per risolvere un'equazione di grado superiore al secondo?
+    > Si porta l'equazione nella forma $P(x) = 0$, si scompone $P(x)$ (raccoglimenti, prodotti notevoli, Ruffini provando gli zeri $\pm\dfrac{p}{q}$) e si applica la legge di annullamento del prodotto. Per le forme particolari (monomie, binomie, trinomie) ci sono metodi diretti.
     * Come si risolve un'equazione monomia?
+        > L'equazione $a x^n = 0$ con $a \ne 0$ ha come unica soluzione $x = 0$.
     * Come si risolve un'equazione trinomia?
+        > Nell'equazione $a x^{2n} + b x^n + c = 0$ si pone $t = x^n$, si risolve $a t^2 + b t + c = 0$ e poi le binomie $x^n = t_1$ e $x^n = t_2$. Nella biquadratica ($n = 2$) si accettano solo le soluzioni $t \ge 0$, da cui $x = \pm\sqrt{t}$.
 
 {{< formulario >}}
 **Scomposizione in fattori**

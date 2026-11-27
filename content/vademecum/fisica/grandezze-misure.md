@@ -7,9 +7,13 @@ weight = 10
 +++
 
 1. Come si scrive un numero in notazione scientifica? Come si determina l'ordine di grandezza?
+    > Si scrive come $a \cdot 10^n$ con $1 \le a < 10$ e $n$ intero (es. $0{,}00052 = 5{,}2 \cdot 10^{-4}$). L'ordine di grandezza è la potenza di 10 più vicina: $10^n$ se $a < 3{,}16$, altrimenti $10^{n+1}$.
     * Come si eseguono le operazioni (prodotto, divisione, somma, sottrazione) tra numeri in notazione scientifica?
+        > Nel prodotto si moltiplicano le mantisse e si sommano gli esponenti, nella divisione si dividono le mantisse e si sottraggono gli esponenti. Per somma e sottrazione prima si portano i numeri allo stesso esponente, poi si sommano o sottraggono le mantisse.
 1. Qual è la procedura per effettuare un'equivalenza tra unità di misura?
+    > Si moltiplica il valore per il fattore di conversione tra le due unità, ricavato dai prefissi (es. $1\ \text{km} = 10^3\ \text{m}$, quindi $2{,}5\ \text{km} = 2{,}5 \cdot 10^3\ \text{m}$). Per superfici e volumi il fattore va elevato al quadrato o al cubo.
 1. Cosa è una grandezza fisica?
+    > È una proprietà di un corpo o di un fenomeno che si può misurare, cioè confrontare con un'unità di misura campione. Si esprime con un numero (la misura) seguito dall'unità di misura.
 
 {{< formulario >}}
 **Notazione scientifica**

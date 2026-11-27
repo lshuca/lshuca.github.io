@@ -119,7 +119,16 @@ draft = true        # finché è in bozza non viene pubblicata
 +++
 ```
 
-Le domande sono un elenco numerato, con eventuali sottodomande puntate. In fondo alla pagina c'è il formulario dell'argomento, scritto con lo shortcode `formulario` come tabelle a due colonne:
+Le domande sono un elenco numerato, con eventuali sottodomande puntate. Sotto ogni domanda c'è la sua risposta rapida, scritta come citazione su una sola riga: sul sito è nascosta e si apre cliccando sulla domanda.
+
+```
+1. Cos'è un versore?
+    > Un vettore di modulo 1, usato per indicare una direzione e un verso.
+    * A cosa servono $\hat\imath$ e $\hat\jmath$?
+        > A scrivere un vettore tramite le componenti: $\vec v = v_x\,\hat\imath + v_y\,\hat\jmath$.
+```
+
+Le risposte stanno subito sotto la domanda, senza righe vuote (4 spazi prima di `>` per le domande, 8 per le sottodomande). In fondo alla pagina c'è il formulario dell'argomento, scritto con lo shortcode `formulario` come tabelle a due colonne:
 
 ```
 {{< formulario >}}

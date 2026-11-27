@@ -176,6 +176,74 @@
     margin-bottom: .6rem;
 }
 
+.vademecum-comandi {
+    color: #575C61;
+    font-size: .95rem;
+}
+
+.vademecum-comandi button {
+    background-color: #FAFAFA;
+    border: 1px solid #000000;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: .9rem;
+    padding: .1rem .6rem;
+}
+
+.vademecum-comandi button:hover {
+    border-color: #AA0000;
+    color: #AA0000;
+}
+
+.content.vademecum .domanda {
+    cursor: pointer;
+}
+
+.content.vademecum .domanda:hover,
+.content.vademecum .domanda:focus-visible {
+    color: #AA0000;
+}
+
+.content.vademecum .domanda::after {
+    color: #AA0000;
+    content: " ▸";
+    font-size: .85em;
+}
+
+.content.vademecum .domanda[aria-expanded="true"]::after {
+    content: " ▾";
+}
+
+.content.vademecum blockquote.risposta {
+    background-color: #FFFFFF;
+    border-left: 3px solid #AA0000;
+    color: #222222;
+    font-size: .95rem;
+    font-style: normal;
+    margin: .3rem 0 .5rem;
+    padding: .35rem .8rem;
+}
+
+.content.vademecum blockquote.risposta p {
+    margin: .2rem 0;
+    text-align: left;
+}
+
+.content.vademecum blockquote.risposta.chiusa {
+    display: none;
+}
+
+@media print {
+    .content.vademecum blockquote.risposta.chiusa {
+        display: block;
+    }
+
+    .vademecum-comandi,
+    .content.vademecum .domanda::after {
+        display: none;
+    }
+}
+
 /* menu a tendina */
 
 #header > nav > .tendina {

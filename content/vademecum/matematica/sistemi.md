@@ -7,9 +7,13 @@ weight = 20
 +++
 
 1. Cosa significa trovare la soluzione di un sistema di equazioni?
+    > Significa trovare i valori delle incognite, cioè la coppia $(x;\, y)$, che soddisfano contemporaneamente tutte le equazioni. Graficamente è il punto di intersezione delle rette che rappresentano le equazioni.
 1. Quali sono i principali metodi per risolvere un sistema lineare di due equazioni in due incognite?
+    > Sostituzione (si ricava un'incognita da un'equazione e la si sostituisce nell'altra), confronto (si ricava la stessa incognita da entrambe e si uguagliano), riduzione (si sommano le equazioni moltiplicate per opportuni numeri per eliminare un'incognita) e Cramer ($x = \dfrac{D_x}{D}$, $y = \dfrac{D_y}{D}$).
 1. Quando un sistema lineare è determinato, indeterminato o impossibile?
+    > Determinato se $D = ab' - a'b \neq 0$ (una soluzione, rette incidenti); impossibile se $\dfrac{a}{a'} = \dfrac{b}{b'} \neq \dfrac{c}{c'}$ (rette parallele distinte); indeterminato se $\dfrac{a}{a'} = \dfrac{b}{b'} = \dfrac{c}{c'}$ (infinite soluzioni, rette coincidenti).
 1. Come si risolve un sistema di disequazioni?
+    > Si risolve separatamente ogni disequazione, si riportano le soluzioni su uno stesso grafico e si prendono i valori comuni a tutte (intersezione): ad esempio $x > 1$ e $x < 4$ danno $1 < x < 4$.
 
 {{< formulario >}}
 **Sistema lineare** ($ax + by = c$ e $a'x + b'y = c'$)

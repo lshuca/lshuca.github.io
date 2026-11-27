@@ -7,7 +7,9 @@ weight = 20
 +++
 
 1. Qual è la forma normale di un'equazione di primo grado e come si risolve?
+    > La forma normale è $ax = b$: con i principi di equivalenza si portano i termini con la $x$ al primo membro e i numeri al secondo, si riduce e, se $a \neq 0$, si dividono ambo i membri per $a$, ottenendo $x = \dfrac{b}{a}$.
 1. Cosa significa che un'equazione è determinata, indeterminata o impossibile?
+    > Determinata: ha una sola soluzione ($a \neq 0$). Indeterminata: ogni numero è soluzione ($0 \cdot x = 0$). Impossibile: non ha soluzioni ($0 \cdot x = b$ con $b \neq 0$).
 
 {{< formulario >}}
 **Principi di equivalenza**

@@ -8,12 +8,19 @@ ripasso = ['/pages/pyphysics/equilibrium/intro_forces', '/pages/pyphysics/equili
 +++
 
 1. Qual è la condizione di equilibrio per un punto materiale?
+    > Un punto materiale fermo resta in equilibrio se la somma vettoriale di tutte le forze che agiscono su di esso è nulla: $\vec F_{\text{tot}} = \vec 0$, cioè $F_{\text{tot},x} = 0$ e $F_{\text{tot},y} = 0$.
 1. Come si rappresenta il diagramma delle forze o di corpo libero?
+    > Si disegna il corpo isolato (anche come un punto) e si rappresentano con frecce tutte e sole le forze che agiscono su di esso, applicate al corpo, con direzione e verso corretti. Poi si sceglie un sistema di assi per scomporle.
 1. Quali sono le caratteristiche (formula, direzione e verso) delle seguenti forze?
+    > Ogni forza è un vettore: oltre all'intensità (in newton) bisogna conoscerne direzione e verso, che dipendono dal tipo di forza.
     * Forza peso
+        > $P = m\,g$ con $g = 9{,}81\ \text{m/s}^2$; è verticale e diretta verso il basso (verso il centro della Terra).
     * Forza elastica
+        > Legge di Hooke: $F_e = k\,\Delta x$, proporzionale alla deformazione della molla; ha la direzione della molla e verso opposto alla deformazione (richiama verso la posizione di riposo).
     * Reazione vincolare normale
+        > È la forza con cui una superficie sostiene un corpo: perpendicolare alla superficie e uscente da essa. Su un piano orizzontale $N = m\,g$, su un piano inclinato $N = m\,g\cos\alpha$.
     * Forza di attrito
+        > È parallela alla superficie di contatto e si oppone al moto (o alla tendenza al moto). Attrito statico $F_s \le \mu_s\,F_\perp$, attrito dinamico $F_d = \mu_d\,F_\perp$.
 
 {{< formulario >}}
 **Equilibrio del punto materiale**
