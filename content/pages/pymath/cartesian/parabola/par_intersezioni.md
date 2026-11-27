@@ -1,6 +1,8 @@
 +++
 title = 'Intersezioni parabola-retta'
+description = "Retta secante, tangente o esterna: il sistema e il segno del discriminante."
 date = 2026-03-10T10:00:00+01:00
+collegati = ['/pages/pymath/cartesian/parabola/par_eser']
 +++
 
 Per trovare i punti di intersezione tra una parabola e una retta è necessario risolvere il sistema formato dalle due equazioni.
@@ -83,5 +85,3 @@ $$x^2 + 1 = x - 5 \implies x^2 - x + 6 = 0$$
 $$\Delta' = 1 - 24 = -23 < 0$$
 
 Il discriminante è negativo: la retta è esterna alla parabola.
-
-[Esercizi sulla parabola]({{< ref "/pages/pymath/cartesian/parabola/par_eser" >}} "Esercizi sulla parabola")

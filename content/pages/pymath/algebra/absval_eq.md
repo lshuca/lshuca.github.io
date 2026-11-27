@@ -1,5 +1,6 @@
 +++
 title = 'Equazioni con valore assoluto'
+description = "Come si risolvono le equazioni con uno o più valori assoluti."
 date = 2025-11-13T16:43:28+01:00
 +++
 

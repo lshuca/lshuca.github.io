@@ -1,6 +1,8 @@
 +++
 title = 'Esercizi sulla parabola'
+description = "Vertice, fuoco, asse e direttrice a partire dall'equazione, con esempi svolti."
 date = 2026-03-10T10:00:00+01:00
+collegati = ['/pages/pymath/cartesian/parabola/par_intro', '/pages/pymath/cartesian/parabola/par_intersezioni']
 +++
 
 <h2>Ricavare le proprietà dall'equazione</h2>
@@ -103,7 +105,3 @@ $$1 = a(3-1)^2 - 3 = 4a - 3 \implies a = 1$$
 L'equazione è:
 
 $$y = (x-1)^2 - 3 = x^2 - 2x - 2$$
-
-[Introduzione alla parabola]({{< ref "/pages/pymath/cartesian/parabola/par_intro" >}} "Introduzione alla parabola")
-
-[Intersezioni parabola-retta]({{< ref "/pages/pymath/cartesian/parabola/par_intersezioni" >}} "Intersezioni parabola-retta")

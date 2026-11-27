@@ -1,6 +1,7 @@
 +++
 aliases = ['/pages/pymath/cartesian/rette_eser/']
 title = 'Operazioni con rette'
+description = "Appartenenza di un punto, rette parallele, perpendicolari e incidenti."
 date = 2024-09-12T20:56:42+01:00
 +++
 

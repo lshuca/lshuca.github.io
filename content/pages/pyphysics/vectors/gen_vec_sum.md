@@ -1,6 +1,7 @@
 +++
 aliases = ['/pages/pyphysics/gen_vec_sum/']
 title = 'Somma di vettori'
+description = "Somma per componenti e regola del parallelogramma, con esercizi generati a caso."
 date = 2024-01-09T15:55:42+01:00
 +++
 

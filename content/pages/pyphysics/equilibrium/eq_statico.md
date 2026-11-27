@@ -1,6 +1,8 @@
 +++
 title = 'Equilibrio statico'
+description = "Primo principio, forza peso e forza normale, con esempi svolti."
 date = 2026-03-10T10:00:00+01:00
+collegati = ['/pages/pyphysics/equilibrium/eq_piano_inclinato', '/pages/pyphysics/equilibrium/eq_momento', '/pages/pyphysics/equilibrium/intro_forces']
 +++
 
 Un corpo è in **equilibrio statico** quando si trova in uno stato di quiete che si mantiene nel tempo. Affinché ciò accada è necessario che la risultante di tutte le forze che agiscono sul corpo sia nulla.
@@ -67,9 +69,3 @@ Sostituendo nel secondo:
 $$T_1 \cdot \dfrac{1}{2} + T_1 \sqrt{3} \cdot \dfrac{\sqrt{3}}{2} = 100 \implies 2 T_1 = 100 \implies T_1 = 50 \, \text{N}$$
 
 $$T_2 = 50\sqrt{3} \approx 86{,}6 \, \text{N}$$
-
-[Piano inclinato]({{< ref "/pages/pyphysics/equilibrium/eq_piano_inclinato" >}} "Piano inclinato")
-
-[Momento di una forza]({{< ref "/pages/pyphysics/equilibrium/eq_momento" >}} "Momento di una forza")
-
-[Introduzione alle forze]({{< ref "/pages/pyphysics/equilibrium/intro_forces" >}} "Introduzione alle forze")

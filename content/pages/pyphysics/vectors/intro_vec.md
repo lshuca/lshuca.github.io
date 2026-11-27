@@ -1,6 +1,7 @@
 +++
 aliases = ['/pages/pyphysics/intro_vec/']
 title = 'Introduzione ai vettori'
+description = "Grandezze scalari e vettoriali: modulo, direzione e verso."
 date = 2024-01-09T15:55:42+01:00
 +++
 
@@ -30,18 +31,3 @@ Con $\vec 0$ abbiamo potuto introdurre il concetto di **vettore nullo**: l'eleme
 Il vettore nullo è un elemento necessario per poter definire uno spazio vettoriale, una struttura algebrica meglio descritta nell'approfondimento specifico [spazio vettoriale]({{< ref "/pages/pyphysics/vectors/vec_space" >}}  "Struttura algebrica").
 
 ![vettore_null](/static/img/vec_null.gif#center)
-
-Per maggiori info sui vettori:
-
-* [Versori]({{< ref "/pages/pyphysics/vectors/vec_unit" >}}  "Versori")
-* [Scomposizione di un vettore]({{< ref "/pages/pyphysics/vectors/vec_scomp" >}}  "Scomposizione di un vettore")
-* [Somma di vettori]({{< ref "/pages/pyphysics/vectors/gen_vec_sum" >}}  "Somma di vettori")
-* [Differenza di vettori]({{< ref "/pages/pyphysics/vectors/gen_vec_sub" >}}  "Differenza di vettori")
-* [Componenti cartesiane di un vettore]({{< ref "/pages/pyphysics/vectors/vec_cartesian" >}}  "Componenti cartesiane di un vettore")
-* [Prodotto tra vettori]({{< ref "/pages/pyphysics/vectors/vec_product_scalar" >}}  "Prodotto tra vettori")
-
-
-
-Approfondimenti:
-
-* [Spazio vettoriale]({{< ref "/pages/pyphysics/vectors/vec_space" >}}  "Spazio vettoriale")

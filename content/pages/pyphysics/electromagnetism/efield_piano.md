@@ -1,6 +1,8 @@
 +++
 title = 'Campo elettrico di un piano infinito con il teorema di Gauss'
+description = "Il campo uniforme di un piano infinito, del condensatore e di una lastra conduttrice."
 date = 2026-11-27T10:00:00+01:00
+collegati = ['/pages/pyphysics/electromagnetism/efield_intro', '/pages/pyphysics/electromagnetism/efield_filo', '/pages/pyphysics/electromagnetism/efield_sfera']
 +++
 
 Un piano infinito carico in modo uniforme genera un campo elettrico di modulo
@@ -108,9 +110,3 @@ Una grande lastra isolante ha una densità di carica uniforme $\sigma = 5{,}0 \,
 $$E = \frac{\sigma}{2 \varepsilon_0} = \frac{5{,}0 \times 10^{-9}}{2 \cdot 8{,}85 \times 10^{-12}} \approx 2{,}8 \times 10^2 \, \text{N/C}$$
 
 Il valore è **lo stesso a entrambe le distanze**: finché ci si trova lontani dai bordi della lastra, il campo non dipende dalla distanza.
-
-[Introduzione al campo elettrico]({{< ref "/pages/pyphysics/electromagnetism/efield_intro" >}} "Introduzione al campo elettrico")
-
-[Campo elettrico di un filo infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_filo" >}} "Campo elettrico di un filo infinito")
-
-[Campo elettrico di una sfera carica]({{< ref "/pages/pyphysics/electromagnetism/efield_sfera" >}} "Campo elettrico di una sfera carica")

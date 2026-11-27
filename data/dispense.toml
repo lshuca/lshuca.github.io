@@ -1,0 +1,97 @@
+# Ordine delle dispense: da qui vengono generati gli indici di Matematica e Fisica,
+# le briciole di pane, la posizione "n di N" e i link precedente/successivo.
+# Per aggiungere una pagina basta inserirne il percorso (senza .md) nella sezione giusta;
+# le pagine in "approfondimenti" vengono segnate come tali e messe in fondo alla sezione.
+
+[matematica]
+titolo = "Matematica"
+indice = "/pages/pymath/pymath"
+
+  [[matematica.sezioni]]
+  id = "rette"
+  titolo = "Piano cartesiano e rette"
+  pagine = [
+    "/pages/pymath/cartesian/intro_cart",
+    "/pages/pymath/cartesian/points_segments",
+    "/pages/pymath/cartesian/rette/rette_intro",
+    "/pages/pymath/cartesian/rette/rette_impl_espl",
+    "/pages/pymath/cartesian/rette/rette_eser",
+    "/pages/pymath/cartesian/rette/rette_fasci",
+    "/pages/pymath/cartesian/rette/rette_form",
+  ]
+
+  [[matematica.sezioni]]
+  id = "parabola"
+  titolo = "Parabola"
+  pagine = [
+    "/pages/pymath/cartesian/parabola/par_intro",
+    "/pages/pymath/cartesian/parabola/par_dirx",
+    "/pages/pymath/cartesian/parabola/par_intersezioni",
+    "/pages/pymath/cartesian/parabola/par_eser",
+  ]
+  approfondimenti = [
+    "/pages/pymath/cartesian/parabola/par_general",
+  ]
+
+  [[matematica.sezioni]]
+  id = "coniche"
+  titolo = "Circonferenza, ellisse e iperbole"
+  pagine = [
+    "/pages/pymath/cartesian/circonferenza/circ_intro",
+    "/pages/pymath/cartesian/ellisse/ellisse_intro",
+    "/pages/pymath/cartesian/iperbole/iperbole_intro",
+  ]
+
+  [[matematica.sezioni]]
+  id = "valore-assoluto"
+  titolo = "Valore assoluto"
+  pagine = [
+    "/pages/pymath/algebra/absval_eq",
+    "/pages/pymath/algebra/absval_diseq",
+    "/pages/pymath/algebra/absval_graph",
+  ]
+
+[fisica]
+titolo = "Fisica"
+indice = "/pages/pyphysics/pyphysics"
+
+  [[fisica.sezioni]]
+  id = "vettori"
+  titolo = "Vettori"
+  pagine = [
+    "/pages/pyphysics/vectors/intro_vec",
+    "/pages/pyphysics/vectors/vec_unit",
+    "/pages/pyphysics/vectors/vec_scomp",
+    "/pages/pyphysics/vectors/gen_vec_sum",
+    "/pages/pyphysics/vectors/gen_vec_sub",
+    "/pages/pyphysics/vectors/vec_cartesian",
+    "/pages/pyphysics/vectors/vec_product_scalar",
+  ]
+  approfondimenti = [
+    "/pages/pyphysics/vectors/vec_goniometry",
+    "/pages/pyphysics/vectors/vec_space",
+  ]
+
+  [[fisica.sezioni]]
+  id = "equilibrio"
+  titolo = "Forze ed equilibrio"
+  pagine = [
+    "/pages/pyphysics/equilibrium/intro_forces",
+    "/pages/pyphysics/equilibrium/intro_eq",
+    "/pages/pyphysics/equilibrium/eq_statico",
+    "/pages/pyphysics/equilibrium/eq_piano_inclinato",
+    "/pages/pyphysics/equilibrium/eq_momento",
+    "/pages/pyphysics/equilibrium/eq_guided",
+  ]
+
+  [[fisica.sezioni]]
+  id = "elettromagnetismo"
+  titolo = "Elettromagnetismo"
+  pagine = [
+    "/pages/pyphysics/electromagnetism/efield_intro",
+    "/pages/pyphysics/electromagnetism/efield_punti",
+    "/pages/pyphysics/electromagnetism/efield_filo",
+    "/pages/pyphysics/electromagnetism/efield_piano",
+    "/pages/pyphysics/electromagnetism/efield_sfera",
+    "/pages/pyphysics/electromagnetism/bfield_intro",
+  ]

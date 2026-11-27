@@ -1,0 +1,53 @@
+{{- /* riquadri in fondo alla pagina: teoria, strumenti, vedi anche, precedente/successivo */ -}}
+{{- $p := .pagina -}}
+{{- $pos := .pos -}}
+
+{{- /* pagine di teoria (per gli strumenti) */ -}}
+{{- $teoria := slice -}}
+{{- range $p.Params.teoria }}{{ with site.GetPage . }}{{ $teoria = $teoria | append . }}{{ end }}{{ end -}}
+
+{{- /* strumenti che rimandano a questa pagina */ -}}
+{{- $strumenti := slice -}}
+{{- if ne $p.Section "strumenti" }}{{ $strumenti = partial "strumenti-per.html" (slice $p.Path) }}{{ end -}}
+
+{{- /* vedi anche, senza ripetere precedente e successivo */ -}}
+{{- $vicini := slice -}}
+{{- with $pos }}{{ with .prec }}{{ $vicini = $vicini | append .Path }}{{ end }}{{ with .succ }}{{ $vicini = $vicini | append .Path }}{{ end }}{{ end -}}
+{{- $vedi := slice -}}
+{{- range $p.Params.collegati }}{{ with site.GetPage . }}{{ if not (in $vicini .Path) }}{{ $vedi = $vedi | append . }}{{ end }}{{ end }}{{ end -}}
+
+{{- if or $teoria $strumenti $vedi -}}
+<aside class="collegati">
+  {{- with $teoria }}
+  <section>
+    <h2>La teoria</h2>
+    <ul>{{ range . }}<li><a class="link" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }} <small>— {{ . }}</small>{{ end }}</li>{{ end }}</ul>
+  </section>
+  {{- end }}
+  {{- with $strumenti }}
+  <section>
+    <h2>Per provare</h2>
+    <ul>{{ range . }}<li><a class="link" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }} <small>— {{ . }}</small>{{ end }}</li>{{ end }}</ul>
+  </section>
+  {{- end }}
+  {{- with $vedi }}
+  <section>
+    <h2>Vedi anche</h2>
+    <ul>{{ range . }}<li><a class="link" href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+  </section>
+  {{- end }}
+</aside>
+{{- end -}}
+
+{{- with $pos -}}
+{{- if or .prec .succ }}
+<nav class="naviga-lezioni" aria-label="Lezione precedente e successiva">
+  {{- with .prec }}
+  <a class="prec" href="{{ .RelPermalink }}"><small>← Precedente</small><span>{{ .Title }}</span></a>
+  {{- else }}<span></span>{{ end }}
+  {{- with .succ }}
+  <a class="succ" href="{{ .RelPermalink }}"><small>Successiva →</small><span>{{ .Title }}</span></a>
+  {{- end }}
+</nav>
+{{- end -}}
+{{- end -}}

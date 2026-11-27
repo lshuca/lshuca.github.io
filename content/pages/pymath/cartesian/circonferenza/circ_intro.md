@@ -1,6 +1,7 @@
 +++
 aliases = ['/pages/pymath/cartesian/circ_intro/']
 title = 'Introduzione alla circonferenza'
+description = "Equazione della circonferenza a partire dalla definizione o da centro e raggio."
 date = 2024-09-29T22:56:42+01:00
 +++
 

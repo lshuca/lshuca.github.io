@@ -1,7 +1,7 @@
 +++
 title = 'Moto parabolico'
 description = 'Lancio di un proiettile: traiettoria, gittata, altezza massima, componenti della velocità.'
-gruppo = 'didattici'
+disciplina = 'fisica'
 weight = 40
 +++
 

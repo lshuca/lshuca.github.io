@@ -1,5 +1,6 @@
 +++
 title = 'Parabola con direttrice parallela a x'
+description = "L'equazione y = ax² + bx + c e il significato dei parametri a, b e c."
 date = 2024-09-29T23:57:42+01:00
 +++
 

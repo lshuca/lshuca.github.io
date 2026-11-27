@@ -1,5 +1,6 @@
 +++
 title = 'Introduzione alla parabola'
+description = "La parabola come luogo geometrico: da fuoco e direttrice all'equazione."
 date = 2024-09-29T23:56:42+01:00
 +++
 

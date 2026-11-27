@@ -1,5 +1,6 @@
 +++
 title = 'Prodotto tra vettori'
+description = "Prodotto scalare e prodotto vettoriale: definizioni, proprietà e calcolo."
 date = 2024-12-03T12:55:42+01:00
 +++
 

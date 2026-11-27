@@ -1,0 +1,13 @@
+{
+  "x": [-6, 6], "y": [-6, 6],
+  "descrizione": "Le rette y = mx + q e y = −mx + q",
+  "cursori": [
+    {"nome": "m", "min": -5, "max": 5, "passo": 0.1, "val": 2},
+    {"nome": "q", "min": -5, "max": 5, "passo": 0.1, "val": 1}
+  ],
+  "curve": [
+    {"y": "m * x + q", "colore": "#AA0000", "etichetta": "y = mx + q", "xEtichetta": 1.2},
+    {"y": "-m * x + q", "colore": "#1F4FBF", "etichetta": "y = −mx + q", "xEtichetta": -4.8}
+  ],
+  "punti": [{"x": "0", "y": "q", "etichetta": "(0, {q})"}]
+}

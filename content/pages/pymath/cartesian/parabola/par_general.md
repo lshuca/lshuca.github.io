@@ -1,5 +1,6 @@
 +++
 title = 'Rimaneggiamenti algebrici'
+description = "I passaggi algebrici che portano dalla definizione all'equazione della parabola."
 date = 2024-09-30T10:52:42+01:00
 +++
 

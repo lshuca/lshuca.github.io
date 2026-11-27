@@ -1,5 +1,6 @@
 +++
 title = 'Spazio vettoriale'
+description = "La definizione algebrica di spazio vettoriale e le sue proprietà."
 date = 2024-02-08T10:56:19+01:00
 +++
 

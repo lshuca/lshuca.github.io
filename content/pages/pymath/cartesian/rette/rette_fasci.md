@@ -1,6 +1,7 @@
 +++
 aliases = ['/pages/pymath/cartesian/rette_fasci/']
 title = 'Fasci di rette'
+description = "Fascio proprio e improprio: tutte le rette per un punto o parallele a una data."
 date = 2024-09-12T21:56:42+01:00
 +++
 

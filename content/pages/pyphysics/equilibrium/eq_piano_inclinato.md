@@ -1,6 +1,8 @@
 +++
 title = 'Piano inclinato'
+description = "Scomposizione della forza peso ed equilibrio su un piano inclinato."
 date = 2026-03-10T10:00:00+01:00
+collegati = ['/pages/pyphysics/equilibrium/eq_statico', '/pages/pyphysics/equilibrium/eq_momento']
 +++
 
 Il piano inclinato è uno dei problemi classici della statica. Consiste nel determinare le condizioni di equilibrio di un corpo che giace su una superficie inclinata di un angolo $\theta$ rispetto all'orizzontale.
@@ -62,7 +64,3 @@ Attrito massimo disponibile:
 $$F_{a,\text{max}} = 0{,}6 \cdot 84{,}9 \approx 50{,}9 \, \text{N}$$
 
 Poiché $F_{a,\text{max}} = 50{,}9 \, \text{N} > P_{\parallel} = 49{,}05 \, \text{N}$, il corpo è in equilibrio.
-
-[Equilibrio statico]({{< ref "/pages/pyphysics/equilibrium/eq_statico" >}} "Equilibrio statico")
-
-[Momento di una forza]({{< ref "/pages/pyphysics/equilibrium/eq_momento" >}} "Momento di una forza")

@@ -1,5 +1,6 @@
 +++
 title = 'Disequazioni con valore assoluto'
+description = "Disequazioni con il valore assoluto minore o maggiore di una quantità."
 date = 2025-11-21T14:30:00+01:00
 +++
 

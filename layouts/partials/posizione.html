@@ -1,0 +1,30 @@
+{{- /*
+  Posizione di una pagina nelle dispense (data/dispense.toml).
+  Restituisce false se la pagina non è nell'elenco, altrimenti un dizionario con:
+  disciplina, indice (pagina indice), sezione, n, totale, approfondimento, prec, succ.
+*/ -}}
+{{- $p := .Path -}}
+{{- $ris := false -}}
+{{- range $chiave, $d := hugo.Data.dispense -}}
+  {{- $seq := slice -}}
+  {{- range $s := $d.sezioni -}}
+    {{- $voci := slice -}}
+    {{- range $s.pagine }}{{ $voci = $voci | append (dict "path" . "app" false) }}{{ end -}}
+    {{- range $s.approfondimenti }}{{ $voci = $voci | append (dict "path" . "app" true) }}{{ end -}}
+    {{- $lezioni := len ($s.pagine | default slice) -}}
+    {{- range $i, $v := $voci -}}
+      {{- $seq = $seq | append (dict "path" $v.path "app" $v.app "sez" $s "n" (add $i 1) "tot" $lezioni) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range $i, $e := $seq -}}
+    {{- if eq $e.path $p -}}
+      {{- $prec := false -}}{{- $succ := false -}}
+      {{- if gt $i 0 }}{{ $prec = site.GetPage (index $seq (sub $i 1)).path }}{{ end -}}
+      {{- if lt (add $i 1) (len $seq) }}{{ $succ = site.GetPage (index $seq (add $i 1)).path }}{{ end -}}
+      {{- $ris = dict "chiave" $chiave "disciplina" $d.titolo "indice" (site.GetPage $d.indice)
+            "sezione" $e.sez "n" $e.n "totale" $e.tot "approfondimento" $e.app
+            "prec" $prec "succ" $succ -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $ris -}}

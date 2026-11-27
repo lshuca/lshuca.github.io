@@ -1,6 +1,8 @@
 +++
 title = 'Introduzione al campo elettrico'
+description = "Legge di Coulomb, definizione di campo elettrico e linee di campo."
 date = 2026-03-10T10:00:00+01:00
+collegati = ['/pages/pyphysics/electromagnetism/efield_punti', '/pages/pyphysics/electromagnetism/efield_filo', '/pages/pyphysics/electromagnetism/efield_piano', '/pages/pyphysics/electromagnetism/efield_sfera']
 +++
 
 Il campo elettrico è uno dei concetti fondamentali dell'elettromagnetismo. Descrive come una carica elettrica modifica lo spazio circostante, esercitando forze su altre cariche.
@@ -53,11 +55,3 @@ Le linee di campo elettrico sono curve che in ogni punto hanno la direzione e il
 Calcolare il modulo del campo elettrico generato da una carica $Q = 2 \times 10^{-6} \, \text{C}$ a una distanza $r = 0{,}5 \, \text{m}$.
 
 $$E = 8{,}99 \times 10^9 \cdot \dfrac{2 \times 10^{-6}}{(0{,}5)^2} = 8{,}99 \times 10^9 \cdot 8 \times 10^{-6} \approx 7{,}19 \times 10^4 \, \text{V/m}$$
-
-[Campo elettrico di cariche puntiformi]({{< ref "/pages/pyphysics/electromagnetism/efield_punti" >}} "Campo elettrico di cariche puntiformi")
-
-[Campo elettrico di un filo infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_filo" >}} "Campo elettrico di un filo infinito")
-
-[Campo elettrico di un piano infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_piano" >}} "Campo elettrico di un piano infinito")
-
-[Campo elettrico di una sfera carica]({{< ref "/pages/pyphysics/electromagnetism/efield_sfera" >}} "Campo elettrico di una sfera carica")

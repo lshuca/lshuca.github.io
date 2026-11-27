@@ -1,6 +1,8 @@
 +++
 title = 'Campo elettrico di cariche puntiformi'
+description = "Principio di sovrapposizione: il campo di più cariche e del dipolo."
 date = 2026-03-10T10:00:00+01:00
+collegati = ['/pages/pyphysics/electromagnetism/efield_intro', '/pages/pyphysics/electromagnetism/efield_filo', '/pages/pyphysics/electromagnetism/efield_piano', '/pages/pyphysics/electromagnetism/efield_sfera']
 +++
 
 Quando più cariche puntiformi sono presenti nello spazio, il campo elettrico risultante in un punto si calcola tramite il **principio di sovrapposizione**.
@@ -50,11 +52,3 @@ Un **dipolo** è formato da due cariche uguali e opposte $+q$ e $-q$ poste a dis
 $$E \approx k_e \dfrac{2qd}{r^3} = k_e \dfrac{p}{r^3}$$
 
 dove $p = q \cdot 2d$ è il **momento di dipolo**. Il campo decresce più rapidamente ($\sim 1/r^3$) rispetto a quello di una carica singola ($\sim 1/r^2$).
-
-[Introduzione al campo elettrico]({{< ref "/pages/pyphysics/electromagnetism/efield_intro" >}} "Introduzione al campo elettrico")
-
-[Campo elettrico di un filo infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_filo" >}} "Campo elettrico di un filo infinito")
-
-[Campo elettrico di un piano infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_piano" >}} "Campo elettrico di un piano infinito")
-
-[Campo elettrico di una sfera carica]({{< ref "/pages/pyphysics/electromagnetism/efield_sfera" >}} "Campo elettrico di una sfera carica")

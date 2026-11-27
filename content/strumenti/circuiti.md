@@ -1,7 +1,7 @@
 +++
 title = 'Resistori in serie e in parallelo'
 description = 'Resistenza equivalente, correnti e tensioni in un circuito con tre resistori.'
-gruppo = 'didattici'
+disciplina = 'fisica'
 weight = 80
 +++
 

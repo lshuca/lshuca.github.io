@@ -1,0 +1,10 @@
+{{- /* strumenti che indicano tra la loro "teoria" una delle pagine date (slice di percorsi) */ -}}
+{{- $percorsi := . -}}
+{{- $ris := slice -}}
+{{- range (where site.RegularPages "Section" "strumenti").ByWeight -}}
+  {{- $s := . -}}
+  {{- range $s.Params.teoria -}}
+    {{- if and (in $percorsi .) (not (in $ris $s)) }}{{ $ris = $ris | append $s }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $ris -}}

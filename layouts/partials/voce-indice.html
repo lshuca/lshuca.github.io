@@ -1,0 +1,6 @@
+{{- $p := .p -}}
+<li>
+  <a class="link" href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+  {{- if partial "interattivo.html" $p }} <span class="etichetta" title="Contiene un simulatore o un grafico interattivo">interattivo</span>{{ end }}
+  {{- with $p.Description }}<br><small>{{ . }}</small>{{ end }}
+</li>

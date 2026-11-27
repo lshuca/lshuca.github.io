@@ -25,6 +25,9 @@ content/
   vademecum/             domande di autovalutazione (matematica/ e fisica/)
   nnlc/                  una pagina per ogni edizione della Notte Nazionale
   compiti/               bozza, non pubblicata (draft = true)
+data/
+  dispense.toml          ordine e sezioni degli appunti (indici e navigazione)
+  grafici/               configurazioni dei grafici interattivi riutilizzati
 layouts/                 modifiche al tema, che resta intatto in themes/
 static/
   css/sito.css           aggiunte allo stile del tema
@@ -35,16 +38,20 @@ static/
 
 ## Aggiungere una pagina di appunti
 
-Si crea il file nella cartella dell'argomento, con titolo e data:
+Si crea il file nella cartella dell'argomento:
 
 ```toml
 +++
 title = 'Titolo'
+description = "Una riga che compare sotto il titolo nell'indice."
 date = 2026-10-29T10:00:00+01:00
+collegati = ['/pages/...']   # facoltativo: pagine da proporre in "Vedi anche"
 +++
 ```
 
-e lo si collega dall'indice (`pymath.md` o `pyphysics.md`) con `{{< ref "/pages/..." >}}`. Le formule si scrivono tra `$...$` e `$$...$$`; per il codice html (canvas, script) si usa lo shortcode `rawhtml`.
+e se ne aggiunge il percorso (senza `.md`) nella sezione giusta di `data/dispense.toml`, sotto `pagine` oppure `approfondimenti`. Da quel file vengono generati l'indice di Matematica o di Fisica, le briciole di pane, la posizione "Lezione n di N" e i link alla lezione precedente e successiva; non serve toccare `pymath.md` o `pyphysics.md`.
+
+Le formule si scrivono tra `$...$` e `$$...$$`; per il codice html (canvas, script) si usa lo shortcode `rawhtml`. Le pagine con almeno tre titoli `<h2>` ricevono in automatico l'indice "In questa pagina". In fondo a ogni lezione compaiono da sole le pagine strumento che la citano tra la loro `teoria`.
 
 ## Aggiungere uno strumento
 
@@ -57,7 +64,20 @@ e lo si collega dall'indice (`pymath.md` o `pyphysics.md`) con `{{< ref "/pages/
    ```
 
    Le funzioni comuni (cursori, pulsanti, canvas, frecce) sono in `comune.js`.
-2. La pagina va in `content/strumenti/<nome>.md` con `title`, `description`, `gruppo` (`'didattici'` o `'nnlc'`, la sezione in cui compare) e `weight` (ordine nell'elenco), e lo strumento si inserisce con `{{< strumento "<nome>" >}}`.
+2. La pagina va in `content/strumenti/<nome>.md` e lo strumento si inserisce con `{{< strumento "<nome>" >}}`. Nel front matter:
+
+   ```toml
+   +++
+   title = 'Moto parabolico'
+   description = "Una riga per la scheda nell'elenco."
+   disciplina = 'fisica'      # 'matematica' o 'fisica': gruppo in cui compare
+   # gruppo = 'nnlc'          # al posto di disciplina, per gli strumenti della Notte Nazionale
+   weight = 40                # ordine nel gruppo
+   teoria = ['/pages/pyphysics/...']   # lezioni collegate, nei due sensi
+   +++
+   ```
+
+   Anche i simulatori dei vettori (`{{< vecsim type="sum" >}}`, vedi `static/js/vecsim.js`) e i grafici interattivi possono avere una loro pagina strumento.
 
 ## Grafici interattivi
 
@@ -78,6 +98,8 @@ Per un grafico nel piano cartesiano non serve scrivere codice: basta lo shortcod
 }
 {{< /grafico >}}
 ```
+
+Se lo stesso grafico serve in più pagine (per esempio in una lezione e nella pagina strumento) la configurazione va in `data/grafici/<nome>.json` e si richiama con `{{< grafico dati="<nome>" />}}`.
 
 Le curve possono essere `y = f(x)`, parametriche (`x` e `y` in funzione di `t`) o rette verticali (solo `x`). Nelle espressioni si possono usare i cursori e le funzioni `sin`, `cos`, `sqrt`, `abs`, `exp`, `log` (logaritmo naturale), `pow`, `pi`; nei testi le espressioni tra graffe vengono calcolate.
 

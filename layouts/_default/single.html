@@ -4,14 +4,33 @@
 
 {{ define "main" }}
 <main id="main" class="post">
+  {{ $pos := partial "posizione.html" . }}
+  {{ if $pos }}
+  <nav class="briciole" aria-label="Percorso">
+    <a class="link" href="{{ $pos.indice.RelPermalink }}">{{ $pos.disciplina }}</a>
+    <span aria-hidden="true">›</span>
+    <a class="link" href="{{ $pos.indice.RelPermalink }}#{{ $pos.sezione.id }}">{{ $pos.sezione.titolo }}</a>
+  </nav>
+  {{ else }}
   {{ $indice := partial "indice.html" . }}
   {{ if and $indice (ne $indice.url .RelPermalink) }}
   <nav class="briciole"><a class="link" href="{{ $indice.url }}">← {{ $indice.nome }}</a></nav>
   {{ end }}
+  {{ end }}
+
   <h1>{{ .Title }}</h1>
   {{ with .Params.sottotitolo }}<p class="sottotitolo">{{ . }}</p>{{ end }}
+  {{ if $pos }}
+  <p class="posizione">
+    {{ if $pos.approfondimento }}Approfondimento{{ else }}Lezione {{ $pos.n }} di {{ $pos.totale }}{{ end }} · {{ $pos.sezione.titolo }}
+  </p>
+  {{ end }}
+
   <article class="content">
     {{ .Content }}
   </article>
+
+  {{ partial "collegamenti.html" (dict "pagina" . "pos" $pos) }}
 </main>
+<script src="{{ "js/navigazione.js" | relURL }}" defer></script>
 {{ end }}

@@ -1,6 +1,7 @@
 +++
 aliases = ['/pages/pymath/cartesian/rette_form/']
 title = 'Formulario sulle rette'
+description = "Le formule da avere sotto mano per i problemi su punti e rette."
 date = 2024-09-12T22:56:42+01:00
 +++
 

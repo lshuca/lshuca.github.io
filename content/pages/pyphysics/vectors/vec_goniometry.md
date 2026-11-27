@@ -1,5 +1,6 @@
 +++
 title = 'Relazioni tra funzioni goniometriche'
+description = "Le relazioni fondamentali tra seno, coseno e tangente."
 date = 2024-03-20T10:38:42+01:00
 +++
 

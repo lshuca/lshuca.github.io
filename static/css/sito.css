@@ -246,3 +246,202 @@
 #header .tendina:focus-within > .sottomenu {
     display: flex;
 }
+
+/* navigazione delle dispense */
+
+.briciole > span {
+    color: #575C61;
+    margin: 0 .35rem;
+}
+
+.posizione {
+    color: #575C61;
+    font-size: .95rem;
+    margin-top: .3rem;
+    text-align: center;
+}
+
+.indice-pagina {
+    border-left: 2px solid #AA0000;
+    font-size: .95rem;
+    margin: 1rem 0 1.5rem;
+    padding: .1rem 0 .1rem .9rem;
+}
+
+.indice-pagina summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.indice-pagina ol {
+    margin: .4rem 0 0;
+    padding-left: 1.4rem;
+}
+
+.indice-pagina li {
+    margin: .15rem 0;
+}
+
+.collegati {
+    border-top: 1px solid #000000;
+    margin-top: 2.5rem;
+    padding-top: .5rem;
+}
+
+.collegati h2 {
+    font-size: 1.1rem;
+    margin: 1rem 0 .4rem;
+}
+
+.collegati ul {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.collegati li {
+    margin: .25rem 0;
+}
+
+.collegati small {
+    color: #575C61;
+}
+
+.naviga-lezioni {
+    display: grid;
+    gap: .8rem;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 2rem;
+}
+
+.naviga-lezioni > a {
+    background-color: #FFFFFF;
+    border: 1px solid #000000;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    padding: .6rem .8rem;
+    text-decoration: none;
+}
+
+.naviga-lezioni > a:hover {
+    border-color: #AA0000;
+    color: #AA0000;
+}
+
+.naviga-lezioni > a.succ {
+    grid-column: 2;
+    text-align: right;
+}
+
+.naviga-lezioni small {
+    color: #575C61;
+}
+
+/* indici di sezione (dispense e strumenti) */
+
+.salta-sezioni {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem 1.2rem;
+    justify-content: center;
+    margin: .5rem 0 1rem;
+}
+
+.indice-sezione {
+    margin-top: 2rem;
+    scroll-margin-top: 1rem;
+}
+
+.content .indice-lezioni {
+    margin: .6rem 0 0;
+    padding-left: 1.8rem;
+}
+
+.content .indice-lezioni > li {
+    margin-bottom: .7rem;
+}
+
+.content .indice-lezioni small {
+    color: #575C61;
+}
+
+.content .indice-lezioni.approfondimenti {
+    list-style: circle;
+}
+
+.content .indice-sottotitolo {
+    color: #575C61;
+    font-style: italic;
+    margin: 1rem 0 0;
+}
+
+.content .indice-strumenti {
+    border-top: 1px dashed #BBBBBB;
+    font-size: .95rem;
+    margin-top: .8rem;
+    padding-top: .5rem;
+}
+
+.content .indice-strumenti > span {
+    font-weight: bold;
+}
+
+.etichetta {
+    border: 1px solid #AA0000;
+    border-radius: 3px;
+    color: #AA0000;
+    font-size: .75rem;
+    letter-spacing: .03em;
+    margin-left: .4rem;
+    padding: 0 .3rem;
+    vertical-align: .1em;
+    white-space: nowrap;
+}
+
+#main.strumenti .gruppo-strumenti {
+    margin-top: 1.5rem;
+    scroll-margin-top: 1rem;
+}
+
+#main.strumenti .gruppo-strumenti > h2 {
+    margin-bottom: .6rem;
+}
+
+.schede {
+    display: grid;
+    gap: .8rem;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.scheda {
+    background-color: #FFFFFF;
+    border: 1px solid #000000;
+    display: flex;
+    flex-direction: column;
+    padding: .7rem .9rem;
+}
+
+.scheda .titolo {
+    font-weight: bold;
+}
+
+.scheda p {
+    color: #575C61;
+    font-size: .9rem;
+    margin: .35rem 0 0;
+    text-align: left;
+}
+
+.scheda p.teoria {
+    border-top: 1px dashed #BBBBBB;
+    font-size: .85rem;
+    margin-top: auto;
+    padding-top: .4rem;
+}
+
+.scheda p:not(.teoria) + p.teoria {
+    margin-top: .6rem;
+}

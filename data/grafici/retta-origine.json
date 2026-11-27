@@ -1,0 +1,14 @@
+{
+  "x": [-6, 6], "y": [-6, 6],
+  "descrizione": "Retta per l'origine e per il punto P, confrontata con y = x",
+  "cursori": [
+    {"nome": "Px", "etichetta": "P_x", "min": -5, "max": 5, "passo": 0.05, "val": 3.25},
+    {"nome": "Py", "etichetta": "P_y", "min": -5, "max": 5, "passo": 0.05, "val": 0.72}
+  ],
+  "curve": [
+    {"y": "x", "colore": "#888888", "tratteggio": true, "etichetta": "y = x", "xEtichetta": 4},
+    {"y": "Py / Px * x", "colore": "#AA0000"}
+  ],
+  "punti": [{"x": "Px", "y": "Py", "etichetta": "P"}],
+  "testi": ["m = P_y / P_x = {Px == 0 ? 'non definito (retta verticale)' : n(Py / Px)}"]
+}

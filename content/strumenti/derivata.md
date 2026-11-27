@@ -1,8 +1,8 @@
 +++
 title = 'Derivata e retta tangente'
 description = 'Dalla retta secante alla retta tangente: il significato geometrico della derivata.'
-gruppo = 'didattici'
-weight = 30
+disciplina = 'matematica'
+weight = 80
 +++
 
 Dato un punto $P(x_0, f(x_0))$ sul grafico di una funzione e un secondo punto $Q(x_0 + h, f(x_0 + h))$, la retta secante $PQ$ ha coefficiente angolare uguale al **rapporto incrementale**

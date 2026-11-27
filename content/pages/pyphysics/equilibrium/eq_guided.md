@@ -1,5 +1,6 @@
 +++
 title = 'Risoluzione guidata di un esercizio di equilibrio'
+description = "Uno sciatore su una pista inclinata: un problema risolto passo per passo."
 date = 2024-01-09T15:56:42+01:00
 +++
 

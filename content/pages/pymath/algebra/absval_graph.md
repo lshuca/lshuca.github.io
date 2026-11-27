@@ -1,6 +1,8 @@
 +++
 title = 'Rappresentazione grafica del valore assoluto'
+description = "Il grafico di y = |f(x)| e la soluzione grafica di equazioni e disequazioni."
 date = 2026-03-10T10:00:00+01:00
+collegati = ['/pages/pymath/algebra/absval_eq', '/pages/pymath/algebra/absval_diseq']
 +++
 
 La rappresentazione grafica del valore assoluto permette di visualizzare geometricamente le soluzioni delle equazioni e disequazioni già studiate analiticamente.
@@ -27,27 +29,7 @@ La funzione $f(x) = x$ è una retta. La sua parte negativa (per $x < 0$) viene r
 
 Nel grafico qui sotto si può spostare il vertice con il cursore $h$ (si ottiene $y = |x - h|$) e la retta orizzontale $y = k$: le intersezioni sono le soluzioni dell'equazione $|x - h| = k$.
 
-{{< grafico >}}
-{
-  "x": [-8, 8], "y": [-4, 8],
-  "descrizione": "Grafico di y = |x - h| e della retta y = k",
-  "cursori": [
-    {"nome": "h", "min": -5, "max": 5, "passo": 1, "val": 0},
-    {"nome": "k", "min": -2, "max": 6, "passo": 0.5, "val": 3}
-  ],
-  "curve": [
-    {"y": "x - h", "colore": "#AAAAAA", "tratteggio": true, "etichetta": "y = x − h", "xEtichetta": -3},
-    {"y": "abs(x - h)", "colore": "#AA0000", "etichetta": "y = |x − h|", "xEtichetta": -7.5},
-    {"y": "k", "colore": "#1F4FBF", "etichetta": "y = k", "xEtichetta": 5.5}
-  ],
-  "punti": [
-    {"x": "h", "y": "0", "etichetta": "V"},
-    {"x": "k >= 0 ? h - k : NaN", "y": "k", "colore": "#1F4FBF"},
-    {"x": "k >= 0 ? h + k : NaN", "y": "k", "colore": "#1F4FBF"}
-  ],
-  "testi": ["|x − ({h})| = {k}   →   {k > 0 ? 'x = ' + n(h - k) + ' oppure x = ' + n(h + k) : (k == 0 ? 'x = ' + n(h) : 'nessuna soluzione')}"]
-}
-{{< /grafico >}}
+{{< grafico dati="valore-assoluto" />}}
 
 <h3>Esempio: $y = |x - 2|$</h3>
 
@@ -80,7 +62,3 @@ Consideriamo $|x + 3| = 7$.
 Graficamente stiamo cercando le intersezioni tra $y = |x + 3|$ (V con vertice in $(-3, 0)$) e la retta $y = 7$.
 
 Le intersezioni si trovano dove $x + 3 = 7$ cioè $x = 4$ e dove $-(x+3) = 7$ cioè $x = -10$, confermando il risultato analitico.
-
-[Equazioni con valore assoluto]({{< ref "/pages/pymath/algebra/absval_eq" >}} "Equazioni con valore assoluto")
-
-[Disequazioni con valore assoluto]({{< ref "/pages/pymath/algebra/absval_diseq" >}} "Disequazioni con valore assoluto")

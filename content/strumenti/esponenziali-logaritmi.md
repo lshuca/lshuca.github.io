@@ -1,8 +1,8 @@
 +++
 title = 'Esponenziali e logaritmi'
 description = 'Grafici di y = aˣ e y = logₐ x al variare della base.'
-gruppo = 'didattici'
-weight = 10
+disciplina = 'matematica'
+weight = 60
 +++
 
 La funzione esponenziale $y = a^x$ e la funzione logaritmica $y = \log_a x$ (con $a > 0$ e $a \neq 1$) sono una l'inversa dell'altra: i loro grafici sono simmetrici rispetto alla bisettrice $y = x$.

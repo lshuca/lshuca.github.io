@@ -1,6 +1,7 @@
 +++
 aliases = ['/pages/pyphysics/gen_vec_sub/']
 title = 'Differenza di vettori'
+description = "La differenza come somma con il vettore opposto, con esercizi generati a caso."
 date = 2024-01-09T15:55:42+01:00
 +++
 

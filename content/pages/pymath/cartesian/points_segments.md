@@ -1,5 +1,6 @@
 +++
 title = 'Punti e segmenti'
+description = "Punto medio e distanza tra due punti, con esercizi generati a caso."
 date = 2024-09-27T17:56:42+01:00
 +++
 

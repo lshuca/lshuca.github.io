@@ -1,5 +1,18 @@
+{{- /*
+  Grafico interattivo (static/js/strumenti/grafico.js).
+  Due modi d'uso:
+    {{< grafico >}} { ...json... } {{< /grafico >}}   configurazione scritta nella pagina
+    {{< grafico dati="ellisse" />}}                   configurazione in data/grafici/ellisse.json,
+                                                      riutilizzabile in più pagine
+*/ -}}
+{{- $conf := "" -}}
+{{- with .Get "dati" -}}
+  {{- with index hugo.Data.grafici . }}{{ $conf = jsonify . }}{{ else }}{{ errorf "grafico: data/grafici/%s.json non trovato (%s)" . $.Position }}{{ end -}}
+{{- else -}}
+  {{- $conf = .Inner -}}
+{{- end -}}
 <div class="strumento grafico" data-grafico>
-  <script type="application/json">{{ .Inner | safeJS }}</script>
+  <script type="application/json">{{ $conf | safeJS }}</script>
   <noscript>Per vedere il grafico serve JavaScript attivo nel browser.</noscript>
 </div>
 {{- if not (.Page.Store.Get "comune-strumenti") }}

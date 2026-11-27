@@ -1,6 +1,8 @@
 +++
 title = 'Introduzione al campo magnetico'
+description = "Il vettore B, la forza di Lorentz, la legge di Biot-Savart e il campo di un filo."
 date = 2026-03-10T10:00:00+01:00
+collegati = ['/pages/pyphysics/electromagnetism/efield_intro', '/pages/pyphysics/electromagnetism/efield_filo', '/pages/pyphysics/electromagnetism/efield_piano', '/pages/pyphysics/electromagnetism/efield_sfera']
 +++
 
 Il campo magnetico è la componente magnetica del campo elettromagnetico. Si manifesta in presenza di cariche in moto (correnti elettriche) o di magneti permanenti.
@@ -62,11 +64,3 @@ Le linee di campo sono **cerchi concentrici** attorno al filo. La direzione segu
 | **Forza su carica in moto** | $q\vec{E}$ | $q\vec{v} \times \vec{B}$ |
 | **Linee di campo** | Da $+$ a $-$ | Chiuse (no monopoli) |
 | **Unità** | V/m | T |
-
-[Introduzione al campo elettrico]({{< ref "/pages/pyphysics/electromagnetism/efield_intro" >}} "Introduzione al campo elettrico")
-
-[Campo elettrico di un filo infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_filo" >}} "Campo elettrico di un filo infinito")
-
-[Campo elettrico di un piano infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_piano" >}} "Campo elettrico di un piano infinito")
-
-[Campo elettrico di una sfera carica]({{< ref "/pages/pyphysics/electromagnetism/efield_sfera" >}} "Campo elettrico di una sfera carica")

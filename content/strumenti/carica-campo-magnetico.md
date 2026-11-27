@@ -1,8 +1,9 @@
 +++
 title = 'Carica in un campo magnetico'
 description = 'Orbita circolare di una carica e principio di funzionamento del ciclotrone.'
-gruppo = 'didattici'
+disciplina = 'fisica'
 weight = 70
+teoria = ['/pages/pyphysics/electromagnetism/bfield_intro']
 +++
 
 Una carica $q$ che entra con velocità $\vec v$ perpendicolare a un campo magnetico uniforme $\vec B$ subisce la forza di Lorentz $\vec F = q \, \vec v \times \vec B$, sempre perpendicolare alla velocità. La forza non cambia il modulo della velocità ma solo la direzione: il moto è **circolare uniforme**.
@@ -29,5 +30,3 @@ per accelerare la carica a ogni passaggio. Arrivata al bordo, la particella esce
 2. Raddoppia la velocità: cosa succede al raggio? E al periodo?
 3. Inverti il campo: cosa cambia?
 4. Nel ciclotrone, come cambia l'energia finale aumentando la ddp tra le D? E aumentando il campo $B$?
-
-Per la teoria: [Introduzione al campo magnetico]({{< ref "/pages/pyphysics/electromagnetism/bfield_intro" >}}).

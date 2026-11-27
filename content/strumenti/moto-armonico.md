@@ -1,7 +1,7 @@
 +++
 title = 'Moto circolare e moto armonico'
 description = 'La proiezione di un moto circolare uniforme oscilla di moto armonico.'
-gruppo = 'didattici'
+disciplina = 'fisica'
 weight = 50
 +++
 

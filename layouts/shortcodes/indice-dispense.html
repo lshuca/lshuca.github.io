@@ -1,0 +1,29 @@
+{{- /*
+  Indice delle dispense di una disciplina, generato da data/dispense.toml.
+  Uso: {{< indice-dispense "fisica" >}}
+*/ -}}
+{{- $d := index hugo.Data.dispense (.Get 0) -}}
+{{- if not $d }}{{ errorf "indice-dispense: disciplina %q non trovata in data/dispense.toml (%s)" (.Get 0) .Position }}{{ end -}}
+<nav class="salta-sezioni" aria-label="Sezioni">
+  {{- range $d.sezioni }}<a class="link" href="#{{ .id }}">{{ .titolo }}</a>{{ end -}}
+</nav>
+{{- range $s := $d.sezioni }}
+{{- $percorsi := union ($s.pagine | default slice) ($s.approfondimenti | default slice) }}
+<section class="indice-sezione" id="{{ $s.id }}">
+  <h2>{{ $s.titolo }}</h2>
+  <ol class="indice-lezioni">
+    {{- range $s.pagine }}{{ with site.GetPage . }}{{ partial "voce-indice.html" (dict "p" . "app" false) }}{{ else }}{{ errorf "indice-dispense: pagina %q non trovata" . }}{{ end }}{{ end }}
+  </ol>
+  {{- with $s.approfondimenti }}
+  <p class="indice-sottotitolo">Approfondimenti</p>
+  <ul class="indice-lezioni approfondimenti">
+    {{- range . }}{{ with site.GetPage . }}{{ partial "voce-indice.html" (dict "p" . "app" true) }}{{ else }}{{ errorf "indice-dispense: pagina %q non trovata" . }}{{ end }}{{ end }}
+  </ul>
+  {{- end }}
+  {{- with partial "strumenti-per.html" $percorsi }}
+  <p class="indice-strumenti"><span>Per provare:</span>
+    {{- range $i, $t := . }}{{ if $i }},{{ end }} <a class="link" href="{{ $t.RelPermalink }}">{{ $t.Title }}</a>{{ end }}
+  </p>
+  {{- end }}
+</section>
+{{- end }}

@@ -1,5 +1,6 @@
 +++
 title = 'Componenti cartesiane di un vettore'
+description = "Seno, coseno e tangente per passare da modulo e angolo alle componenti."
 date = 2024-03-20T10:38:42+01:00
 +++
 

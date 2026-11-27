@@ -4,19 +4,26 @@ disciplina = 'matematica'
 anno = 4
 classi = [4, 5]
 weight = 20
-draft = true
+ripasso = ['/vademecum/matematica/disequazioni', '/vademecum/matematica/sistemi', '/vademecum/matematica/rette', '/vademecum/matematica/parabola', '/vademecum/matematica/iperbole', '/pages/pymath/algebra/absval_graph']
 +++
 
-1. Cos'è una funzione reale di variabile reale? Cosa sono dominio e codominio?
+1. Cos'è una funzione reale di variabile reale? Cosa sono dominio, codominio e immagine?
+    * Come si riconosce dal grafico se una curva è il grafico di una funzione?
 1. Come si classificano le funzioni (algebriche e trascendenti, razionali e irrazionali, intere e fratte)?
 1. Come si determina il dominio di una funzione?
     * Quali condizioni impongono denominatori, radici di indice pari e logaritmi?
+    * Perché le radici di indice dispari non pongono condizioni?
 1. Come si trovano le intersezioni con gli assi cartesiani?
+    * Quante intersezioni con l'asse $y$ può avere al massimo una funzione? Perché?
 1. Come si studia il segno di una funzione e come si riporta sul grafico?
 1. Quando una funzione è pari? Quando è dispari? Come si vede dal grafico?
-1. Quando una funzione è crescente o decrescente in un intervallo?
+    * Come si verifica algebricamente la parità di una funzione?
+1. Quando una funzione è crescente o decrescente in un intervallo? Cosa significa che è monotona?
 1. Quando una funzione è iniettiva, suriettiva, biettiva?
     * Quando una funzione è invertibile? Come si ottiene il grafico della funzione inversa?
-1. Cos'è una funzione composta?
-1. Come si disegna il grafico di una funzione definita a tratti?
-1. Quali informazioni si possono leggere dal grafico di una funzione?
+1. Cos'è una funzione periodica? Quali esempi conoscete?
+1. Cos'è una funzione composta? Perché in generale $f(g(x)) \ne g(f(x))$?
+1. Come si disegna il grafico di una funzione definita a tratti? E di una funzione con valore assoluto?
+1. Come cambia il grafico di $y = f(x)$ con le trasformazioni geometriche?
+    * Come si ottengono i grafici di $y = f(x) + k$, $y = f(x - h)$, $y = -f(x)$, $y = f(-x)$, $y = |f(x)|$?
+1. Quali informazioni si possono leggere dal grafico di una funzione (dominio, immagine, zeri, segno, monotonia, simmetrie)?

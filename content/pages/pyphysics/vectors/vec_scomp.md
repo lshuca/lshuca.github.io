@@ -1,5 +1,6 @@
 +++
 title = 'Scomposizione di un vettore'
+description = "Componenti di un vettore lungo due direzioni e lungo gli assi cartesiani."
 date = 2024-02-01T17:44:20+01:00
 +++
 

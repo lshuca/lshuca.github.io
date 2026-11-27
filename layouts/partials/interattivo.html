@@ -1,0 +1,7 @@
+{{- /* true se la pagina contiene un simulatore o un grafico con cursori */ -}}
+{{- $r := .RawContent -}}
+{{- $si := or (strings.Contains $r "{{< vecsim") (strings.Contains $r "{{< strumento") (strings.Contains $r "\"cursori\"") -}}
+{{- range findRESubmatch `grafico dati="([^"]+)"` $r -}}
+  {{- with index hugo.Data.grafici (index . 1) }}{{ if .cursori }}{{ $si = true }}{{ end }}{{ end -}}
+{{- end -}}
+{{- return $si -}}

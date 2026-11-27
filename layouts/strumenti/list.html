@@ -4,25 +4,39 @@
 {{ end }}
 
 {{ define "main" }}
-<main id="main" class="archive">
+<main id="main" class="archive strumenti">
   <h1>{{ .Title }}</h1>
   {{ with .Content }}<article class="content">{{ . }}</article>{{ end }}
-  {{ range slice (dict "gruppo" "didattici" "titolo" "Simulatori didattici") (dict "gruppo" "nnlc" "titolo" "Simulatori NNLC") }}
-  {{ $titolo := .titolo }}
-  {{ with where $.Pages "Params.gruppo" .gruppo }}
-  <div class="post-group">
-    <h2>{{ $titolo }}</h2>
-    <ul>
+
+  {{ $nnlc := where .Pages "Params.gruppo" "nnlc" }}
+  {{ $didattici := complement $nnlc .Pages }}
+  {{ $gruppi := slice
+      (dict "id" "matematica" "titolo" "Matematica" "pagine" (where $didattici "Params.disciplina" "matematica"))
+      (dict "id" "fisica" "titolo" "Fisica" "pagine" (where $didattici "Params.disciplina" "fisica"))
+      (dict "id" "nnlc" "titolo" "Notte Nazionale del Liceo Classico" "pagine" $nnlc) }}
+
+  <nav class="salta-sezioni" aria-label="Gruppi di strumenti">
+    {{- range $gruppi }}{{ if .pagine }}<a class="link" href="#{{ .id }}">{{ .titolo }}</a>{{ end }}{{ end -}}
+  </nav>
+
+  {{ range $g := $gruppi }}
+  {{ with $g.pagine }}
+  <section class="gruppo-strumenti" id="{{ $g.id }}">
+    <h2>{{ $g.titolo }}</h2>
+    <ul class="schede">
       {{ range .ByWeight }}
-      <li>
-        <span>
-          <a class="link" href="{{ .RelPermalink }}">{{ .Title }}</a>
-          {{ with .Description }}<br><small>{{ . }}</small>{{ end }}
-        </span>
+      <li class="scheda">
+        <a class="link titolo" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        {{ with .Description }}<p>{{ . }}</p>{{ end }}
+        {{ $teoria := slice }}
+        {{ range .Params.teoria }}{{ with site.GetPage . }}{{ $teoria = $teoria | append . }}{{ end }}{{ end }}
+        {{ with $teoria }}
+        <p class="teoria">Teoria: {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a class="link" href="{{ $t.RelPermalink }}">{{ $t.Title }}</a>{{ end }}</p>
+        {{ end }}
       </li>
       {{ end }}
     </ul>
-  </div>
+  </section>
   {{ end }}
   {{ end }}
 </main>

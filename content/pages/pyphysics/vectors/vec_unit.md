@@ -1,5 +1,6 @@
 +++
 title = 'Versori'
+description = "Vettori di modulo 1, i versori degli assi e il versore di un vettore qualsiasi."
 date = 2024-01-09T15:55:42+01:00
 +++
 

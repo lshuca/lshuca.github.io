@@ -1,6 +1,8 @@
 +++
 title = 'Momento di una forza'
+description = "Momento di una forza, equilibrio rotazionale e principio della leva."
 date = 2026-03-10T10:00:00+01:00
+collegati = ['/pages/pyphysics/equilibrium/eq_statico', '/pages/pyphysics/equilibrium/eq_piano_inclinato']
 +++
 
 Il momento di una forza (o **coppia**) misura la capacità di una forza di produrre una rotazione attorno a un punto fisso detto **polo**.
@@ -61,7 +63,3 @@ $$F \cdot d - P_1 \cdot 3 - P_T \cdot 2 = 0$$
 $$200 \cdot d = 100 \cdot 3 + 196{,}2 \cdot 2 = 692{,}4$$
 
 $$d = \dfrac{692{,}4}{200} \approx 3{,}46 \, \text{m}$$
-
-[Equilibrio statico]({{< ref "/pages/pyphysics/equilibrium/eq_statico" >}} "Equilibrio statico")
-
-[Piano inclinato]({{< ref "/pages/pyphysics/equilibrium/eq_piano_inclinato" >}} "Piano inclinato")

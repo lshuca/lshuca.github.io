@@ -1,8 +1,9 @@
 +++
 title = 'Funzioni goniometriche'
 description = 'Ampiezza, periodo, fase e traslazione verticale di y = A sin(ωx + φ) + k.'
-gruppo = 'didattici'
-weight = 20
+disciplina = 'matematica'
+weight = 70
+teoria = ['/pages/pyphysics/vectors/vec_cartesian', '/pages/pyphysics/vectors/vec_goniometry']
 +++
 
 Partendo dal grafico di $y = \sin x$ (tratteggiato) si possono ottenere tutte le sinusoidi

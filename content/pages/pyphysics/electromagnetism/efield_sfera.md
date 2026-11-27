@@ -1,6 +1,8 @@
 +++
 title = 'Campo elettrico di una sfera carica con il teorema di Gauss'
+description = "Sfera conduttrice e isolante: il campo dentro e fuori con il teorema di Gauss."
 date = 2026-11-27T10:00:00+01:00
+collegati = ['/pages/pyphysics/electromagnetism/efield_intro', '/pages/pyphysics/electromagnetism/efield_filo', '/pages/pyphysics/electromagnetism/efield_piano']
 +++
 
 Consideriamo una sfera di raggio $R$ con carica totale $Q$. Vogliamo trovare il campo elettrico in un punto $P$ a distanza $r$ dal centro, sia **fuori** ($r > R$) sia **dentro** ($r < R$) la sfera.
@@ -127,9 +129,3 @@ $$E = k_e \frac{Q}{r_2^2} = 8{,}99 \times 10^9 \cdot \frac{2{,}0 \times 10^{-9}}
 $$E = k_e \frac{Q}{R^3} \, r_1 = 8{,}99 \times 10^9 \cdot \frac{2{,}0 \times 10^{-9}}{(0{,}10)^3} \cdot 0{,}050 \approx 9{,}0 \times 10^2 \, \text{N/C}$$
 
 Per confronto, sulla superficie ($r = R$) il campo vale $k_e \dfrac{Q}{R^2} \approx 1{,}8 \times 10^3 \, \text{N/C}$ in entrambi i casi.
-
-[Introduzione al campo elettrico]({{< ref "/pages/pyphysics/electromagnetism/efield_intro" >}} "Introduzione al campo elettrico")
-
-[Campo elettrico di un filo infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_filo" >}} "Campo elettrico di un filo infinito")
-
-[Campo elettrico di un piano infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_piano" >}} "Campo elettrico di un piano infinito")

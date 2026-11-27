@@ -1,6 +1,8 @@
 +++
 title = 'Campo elettrico di un filo infinito con il teorema di Gauss'
+description = "Il campo di un filo infinito ricavato con il teorema di Gauss."
 date = 2025-11-04T10:30:00+01:00
+collegati = ['/pages/pyphysics/electromagnetism/efield_intro', '/pages/pyphysics/electromagnetism/efield_piano', '/pages/pyphysics/electromagnetism/efield_sfera']
 +++
 
 Il campo elettrico generato da un filo rettilineo infinito, carico in modo uniforme, è spesso ricordato solo come formula:
@@ -112,9 +114,3 @@ Un filo molto lungo ha una densità di carica $\lambda = 3{,}0 \, \mu\text{C/m}$
 $$E = \frac{2 k_e \lambda}{r} = \frac{2 \cdot 8{,}99 \times 10^9 \cdot 3{,}0 \times 10^{-6}}{0{,}20} \approx 2{,}70 \times 10^5 \, \text{N/C}$$
 
 Il campo è perpendicolare al filo e diretto verso l'esterno, perché $\lambda > 0$. A $40 \, \text{cm}$ dal filo varrebbe la metà, circa $1{,}35 \times 10^5 \, \text{N/C}$.
-
-[Introduzione al campo elettrico]({{< ref "/pages/pyphysics/electromagnetism/efield_intro" >}} "Introduzione al campo elettrico")
-
-[Campo elettrico di un piano infinito]({{< ref "/pages/pyphysics/electromagnetism/efield_piano" >}} "Campo elettrico di un piano infinito")
-
-[Campo elettrico di una sfera carica]({{< ref "/pages/pyphysics/electromagnetism/efield_sfera" >}} "Campo elettrico di una sfera carica")
