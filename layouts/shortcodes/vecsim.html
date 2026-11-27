@@ -1,0 +1,22 @@
+{{- /*
+  Simulatore interattivo su piano cartesiano (vedi static/js/vecsim.js).
+  Parametri:
+    type     = sum | sub | scomp | unit | segment
+    solution = show (default) | hide   -> soluzione visibile all'apertura
+  Esempio: {{< vecsim type="sum" solution="hide" >}}
+*/ -}}
+{{- if not (.Page.Scratch.Get "vecsimLoaded") -}}
+{{- .Page.Scratch.Set "vecsimLoaded" true -}}
+<style>
+  .vecsim { max-width: 440px; margin: 1.5em auto; text-align: center; }
+  .vecsim-canvas { width: 100%; max-width: 440px; aspect-ratio: 1 / 1; border: 1px solid #999; display: block; margin: 0 auto; background: #fff; }
+  .vecsim-controls { margin: .6em 0; display: flex; gap: .5em; justify-content: center; flex-wrap: wrap; }
+  .vecsim-controls button { font: inherit; font-size: .9em; padding: .3em .9em; border: 1px solid #888; border-radius: 4px; background: #f6f6f6; cursor: pointer; }
+  .vecsim-controls button:hover { background: #e8e8e8; }
+  .vecsim ul { list-style: none; padding: 0; margin: .3em 0; text-align: left; }
+  .vecsim li { margin: .35em 0; padding: .2em 0; overflow-x: auto; overflow-y: hidden; }
+  .vecsim-solution { border-top: 1px dashed #bbb; padding-top: .3em !important; }
+</style>
+<script defer src="{{ "js/vecsim.js" | relURL }}"></script>
+{{- end }}
+<div class="vecsim" data-type="{{ .Get "type" }}" data-solution="{{ .Get "solution" | default "show" }}"></div>
