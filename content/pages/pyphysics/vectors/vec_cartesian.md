@@ -4,11 +4,11 @@ description = "Seno, coseno e tangente per passare da modulo e angolo alle compo
 date = 2024-03-20T10:38:42+01:00
 +++
 
-Analizzando le coordinate cartesiane di un vettore possiamo notare che queste compongono un triangolo rettangolo, cioè un triangolo che presenta un angolo retto ($\pi/2$) opposto al lato definito come ipotenusa ($I$) e compreso tra i due cateti ($c_1$ e $c_2$).
+Analizzando le coordinate cartesiane di un vettore possiamo notare che queste compongono un triangolo rettangolo, cioè un triangolo che presenta un angolo retto ($\pi/2$ = $90 ^\circ$) opposto al lato definito come ipotenusa ($I$) e compreso tra i due cateti ($c_1$ e $c_2$).
 
 ![vec_rectangle](/static/img/vec_rectangle.png "Triangolo rettangolo")
 
-Possiamo facilmente identificare l'angolo $\theta$ come l'angolo opposto alla componente $y$ del vettore, il terzo angolo risulterà quindi $\gamma = \dfrac{\pi}{2} - \theta$ per il teorema della somma degli angoli interni di un triangolo[^1].
+Possiamo facilmente identificare l'angolo $\theta$ come l'angolo opposto alla componente $y$ del vettore, il terzo angolo risulterà quindi $\gamma = \dfrac{\pi}{2} - \theta = 90 ^\circ - \theta$ per il teorema della somma degli angoli interni di un triangolo[^1].
 
 <h2>Funzioni goniometriche</h2>
 
