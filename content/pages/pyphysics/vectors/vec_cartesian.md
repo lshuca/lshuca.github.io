@@ -38,15 +38,15 @@ $$ sin \gamma = \dfrac{c_1}{I} $$
 
 La funzione tangente di un angolo $\theta$ (simbolo $tan\theta$) è definita come il rapporto tra la lunghezza del cateto opposto all'angolo e la lunghezza del cateto adiacente.
 
-$$ tan \theta = \dfrac{c_2}{c_1} \rightarrow c_2 = c_1 tan \theta$$
+$$ \tan \theta = \dfrac{c_2}{c_1} \rightarrow c_2 = c_1 \tan \theta$$
 
 Analogamente possiamo vedere che.
 
-$$ tan \gamma = \dfrac{c_1}{c_2} $$
+$$ \tan \gamma = \dfrac{c_1}{c_2} $$
 
 Possiamo fare riferimento alle definizioni di $\sin$ e $\cos$ per notare che
 
-$$ tan \theta = \dfrac{c_2}{c_1} = \dfrac{I \sin \theta}{I \cos \theta} = \dfrac{\sin \theta}{\cos \theta} $$
+$$ \tan \theta = \dfrac{c_2}{c_1} = \dfrac{I \sin \theta}{I \cos \theta} = \dfrac{\sin \theta}{\cos \theta} $$
 
 
 Per maggiori informazioni tra le funzioni goniometriche rifarsi al link in calce.
