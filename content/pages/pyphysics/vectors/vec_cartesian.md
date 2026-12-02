@@ -16,23 +16,23 @@ Le funzioni goniometriche sono delle funzioni matematiche che ci permettono, tra
 
 <h3>Coseno</h3>
 
-La funzione coseno di un angolo $\theta$ (simbolo $cos\theta$) è definita come il rapporto tra la lunghezza del cateto adiacente all'angolo e la lunghezza dell'ipotenusa.
+La funzione coseno di un angolo $\theta$ (simbolo $\cos\theta$) è definita come il rapporto tra la lunghezza del cateto adiacente all'angolo e la lunghezza dell'ipotenusa.
 
-$$ cos \theta = \dfrac{c_1}{I} \rightarrow c_1 = I cos \theta $$
+$$ \cos \theta = \dfrac{c_1}{I} \rightarrow c_1 = I \cos \theta $$
 
 Analogamente possiamo vedere che.
 
-$$ cos \gamma = \dfrac{c_2}{I} $$
+$$ \cos \gamma = \dfrac{c_2}{I} $$
 
 <h3>Seno</h3>
 
-La funzione seno di un angolo $\theta$ (simbolo $sin\theta$) è definita come il rapporto tra la lunghezza del cateto opposto all'angolo e la lunghezza dell'ipotenusa.
+La funzione seno di un angolo $\theta$ (simbolo $\sin\theta$) è definita come il rapporto tra la lunghezza del cateto opposto all'angolo e la lunghezza dell'ipotenusa.
 
-$$ sin \theta = \dfrac{c_2}{I} \rightarrow c_2 = I sin \theta$$
+$$ \sin \theta = \dfrac{c_2}{I} \rightarrow c_2 = I \sin \theta$$
 
 Analogamente possiamo vedere che.
 
-$$ sin \gamma = \dfrac{c_1}{I} $$
+$$ \sin \gamma = \dfrac{c_1}{I} $$
 
 <h3>Tangente</h3>
 
